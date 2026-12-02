@@ -2,6 +2,7 @@
 title Student Websites
 
 REM Open websites for students
+start "" "https://sites.google.com"
 start "" "https://zhecham.github.io/ICT-curriculum/"
 start "" "https://docs.google.com/forms/d/e/1FAIpQLSf7j5zcdnkRlB7Ybf5WVXE-abUeCR4wv0kUpcoM01HuXKi2MQ/viewform"
 exit
