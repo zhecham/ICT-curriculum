@@ -2,7 +2,7 @@
 title Student Websites
 
 REM Open websites for students
-start "" "https://sites.google.com"
+start "" "https://app.managesmarter.app/omf/teacher/"
 start "" "https://zhecham.github.io/ICT-curriculum/"
 start "" "https://makecode.microbit.org/"
 exit
