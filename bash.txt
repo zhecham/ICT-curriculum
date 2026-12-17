@@ -5,4 +5,5 @@ REM Open websites for students
 start "" "https://app.managesmarter.app/omf/teacher/"
 start "" "https://zhecham.github.io/ICT-curriculum/"
 start "" "https://makecode.microbit.org/"
+start "" "https://zhecham.github.io/ICT-curriculum/q2quiz/G8_Q2_quiz_rev.html/"
 exit
