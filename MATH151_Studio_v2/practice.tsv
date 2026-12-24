@@ -1,0 +1,60 @@
+1	Evaluate 18−6÷3.	16	Divide first: 6÷3=2; then 18−2=16.	Evaluate −5−(−9).	4	Subtracting a negative is adding: −5+9=4.
+2	Calculate 3/4−1/6.	7/12	Common denominator 12: 9/12−2/12=7/12.	Calculate (2/3)÷(4/5).	5/6	Multiply by reciprocal: (2/3)(5/4)=10/12=5/6.
+3	Solve 5x−7=18.	5	Add 7: 5x=25. Divide by 5.	Evaluate √49+2³.	15	√49=7 and 2³=8; sum 15.
+4	Find the positive root of x²−9=0.	3	(x−3)(x+3)=0 gives ±3; choose positive.	Find the larger root of x²−9x+20=0.	5	Factor (x−4)(x−5)=0.
+5	If f(x)=x²−3, find f(−4).	13	(−4)²−3=16−3.	What is the minimum output of f(x)=x²+2 on all real x?	2	x²≥0 and equals 0 at x=0.
+6	For y=−3x+7, find the y-intercept.	7	At x=0 the output is 7.	Which x-value is excluded from the domain of 2/(x+4)?	−4	The denominator is zero when x=−4.
+7	For f(x)=x² and g(x)=x+1, find f(g(3)).	16	g(3)=4; f(4)=16.	If f(x)=3x+6, evaluate f⁻¹(15).	3	Solve 3x+6=15 → x=3.
+8	Evaluate ln(e⁴).	4	ln and e^x are inverse functions.	Evaluate log₃(1/9).	−2	3⁻²=1/9.
+9	Evaluate sin(π/2).	1	At a quarter turn the unit-circle y-coordinate is 1.	Evaluate tan(π/4).	1	The sine and cosine are equal and nonzero.
+10	For x≠1, f(x)=(x²−1)/(x−1). Find its limit at 1.	2	Cancel x−1 to obtain x+1; approach 1.	For f(x)=x²+2, find the limit as x approaches −2.	6	Polynomial is continuous: (−2)²+2=6.
+11	Evaluate lim x→0 (√(9+x)−3)/x.	1/6	Multiply by conjugate: 1/(√(9+x)+3)→1/6.	Evaluate lim x→2 (x³−8)/(x−2).	12	Factor difference of cubes: x²+2x+4→4+4+4.
+12	Evaluate lim x→0 x²cos(1/x).	0	Bound between −x² and x²; both approach zero.	Evaluate lim x→0 sin(7x)/(2x).	7/2	Rewrite as (7/2)·sin(7x)/(7x).
+13	Find the horizontal asymptote y-value of (7x²+2)/(2x²−1).	7/2	Divide by x²; leading coefficient ratio 7/2.	Find the vertical asymptote x-coordinate of 1/(x−5).	5	At x=5 the denominator approaches zero and the numerator remains 1.
+14	What value of f(2) makes f(x)=(x²−4)/(x−2) for x≠2 continuous?	4	For x≠2 the expression is x+2. Its limit at 2 is 4.	For f(x)=|x|, is f continuous at zero? Enter yes or no.	yes	The two one-sided limits are 0 and f(0)=0.
+15	For f(x)=x³−10 on [2,3], evaluate f(2).	−2	8−10=−2; f(3)=17, so IVT gives a root.	For f(x)=x²+1, can IVT prove a zero on [−1,1]? yes/no.	no	All values are at least 1, so no zero exists.
+16	For f(x)=x², compute average slope from x=2 to x=3.	5	(9−4)/(3−2)=5.	For position s(t)=t²+3t, find velocity at t=2.	7	s′(t)=2t+3, so s′(2)=7.
+17	Find the derivative of 5x³−4x at x=1.	11	15x²−4 at 1 is 11.	Is |x| differentiable at x=0? yes/no.	no	Left derivative −1 and right derivative +1 differ.
+18	Find derivative of x²(x+2) at x=1.	7	Product rule: 2x(x+2)+x²; at 1 gives 6+1.	Find derivative of x/(x+1) at x=1.	1/4	Quotient rule: ((x+1)−x)/(x+1)²=1/(x+1)².
+19	Differentiate (x²+1)³ and evaluate at x=1.	24	3(x²+1)²·2x=3·4·2.	Differentiate √(3x+1) and evaluate at x=1.	3/4	(1/2)(3x+1)^−1/2·3=3/(2√4).
+20	Find derivative of cos(2x) at x=π/4.	−2	−2 sin(2x)=−2sin(π/2).	Find derivative of tan(4x) at x=0.	4	4sec²(0)=4.
+21	Find derivative of e^(3x) at x=0.	3	3e^(3x) at zero is 3.	Find derivative of ln(x²+4) at x=2.	1/2	2x/(x²+4)=4/8.
+22	For x²+4y²=20, find dy/dx at (2,2).	−1/4	2x+8yy′=0 → y′=−x/(4y)=−2/8.	For y=x^x (x>0), evaluate y′ at x=1.	1	Log differentiate: y′=x^x(ln x+1), at 1 equals 1.
+23	Find derivative of arcsin(x/2) at 0.	1/2	(1/2)/√(1−(x/2)²) at zero equals 1/2.	Find derivative of arccos x at 0.	−1	−1/√(1−x²) at zero equals −1.
+24	A square has side 5 cm increasing at 2 cm/s. Area rate in cm²/s?	20	A=s², dA/dt=2s ds/dt=2·5·2.	A cube has side 3 cm increasing at 1 cm/s. Volume rate in cm³/s?	27	V=s³, dV/dt=3s² ds/dt=3·9·1.
+25	For x²−4x on [0,4], find the Rolle point c.	2	Endpoints both 0; derivative 2x−4 vanishes at 2.	For x³ on [0,2], what is the average slope?	4	(8−0)/(2−0)=4; MVT equates this to some f′(c).
+26	Use linearization at 9 to estimate √9.12.	3.02	L(x)=3+(x−9)/6; add 0.12/6=0.02.	Newton step for x²−4 starting at x=3.	13/6	x_new=3−(9−4)/6=18/6−5/6.
+27	Evaluate lim x→0 ln(1+x)/x.	1	0/0; derivatives 1/(1+x) and 1, limit 1.	Evaluate lim x→∞ x/e^x.	0	∞/∞; derivative quotient 1/e^x→0.
+28	Find the absolute maximum of x² on [−2,3].	9	Critical value at 0 is 0, endpoint values 4 and 9.	Find the critical x of x²+8x+1.	−4	2x+8=0 gives −4.
+29	A rectangle has perimeter 40. What width maximizes area?	10	A=x(20−x); A′=20−2x=0 at x=10; maximum since A″=−2.	For f=x³−12x, find the positive critical x.	2	3x²−12=0 → x²=4 → positive root 2.
+30	Find f″(1) for f=x³−3x².	0	f′=3x²−6x; f″=6x−6; at 1 zero.	For f=x³−3x, find the local maximum y-value.	2	f′ zeros ±1; at −1, f″=−6<0, f(−1)=2.
+31	Find the coefficient of x⁵ in ∫15x⁴dx.	3	Divide coefficient by new exponent: 15/5=3.	Find the coefficient of x² in ∫(6x+5)dx.	3	∫6x=3x²; ∫5=5x.
+32	Given y′=4x and y(1)=7, find C in y=2x²+C.	5	7=2+C.	Given y′=cos x and y(0)=3, find C in y=sin x+C.	3	sin 0=0, so C=3.
+33	Compute right sum for f=x² on [0,2], N=2.	5	Width 1; heights 1 and 4; sum 5.	Compute left sum for f=x on [0,3], N=3.	3	Width 1; heights 0,1,2; sum 3.
+34	Evaluate ∫₀³ 3x² dx.	27	[x³]₀³=27.	Find derivative at x=2 of F(x)=∫₀ˣ t³dt.	8	FTC gives F′(x)=x³; at 2, 8.
+35	Evaluate ∫₂⁰ x dx.	−2	[x²/2]₂⁰=0−2.	Find the average value of x² over [0,6].	12	Integral=6³/3=72; divide by 6.
+36	Find coefficient of (x³+1)⁴ in ∫3x²(x³+1)³dx.	1/4	u=x³+1, du=3x²dx; integrate u³.	Find coefficient of sin(5x) in ∫cos(5x)dx.	1/5	With u=5x, dx=du/5.
+37	Evaluate ∫₀¹ 6x(1+x²)² dx.	7	u=1+x², du=2x dx; integral=3∫₁² u²du=[u³]₁²=7.	Evaluate ∫₁² 1/x dx. Enter ln(2).	ln(2)	[ln x]₁²=ln 2−ln 1=ln 2.
+38	Find area between y=4 and y=x² on [0,2].	16/3	∫₀² (4−x²)dx=8−8/3=16/3.	Find area between y=x and y=0 on [0,3].	9/2	Integral ∫₀³ x dx=9/2.
+39	Find area between x=y and x=y² for y from 0 to 1.	1/6	Right boundary y, left boundary y²; integrate y−y².	Find area between x=2y and x=0 for y from 0 to 3.	9	∫₀³ 2y dy=[y²]₀³=9.
+40	Find coefficient of arctan(x/4) in ∫dx/(16+x²).	1/4	Let u=x/4; dx=4du and denominator=16(1+u²).	Find coefficient of arcsin(x/3) in ∫dx/√(9−x²).	1	u=x/3 cancels the scale from dx and root.
+41	Find constant coefficient in (Ax+B)e^x+C = ∫xe^x dx.	−1	Parts gives xe^x−e^x+C, so B=−1.	Find coefficient of x in ∫ln x dx = x ln x + Bx+C.	−1	Parts u=ln x, dv=dx; subtract ∫1dx=x.
+42	Evaluate ∫₀¹ xe^x dx.	1	[(x−1)e^x]₀¹=0−(−1)=1.	Find constant term in P(x) for ∫x²e^x dx=e^x P(x)+C.	2	Twice applying parts gives P=x²−2x+2.
+43	Evaluate ∫₀^(π/2) sin x cos x dx.	1/2	u=sin x; bounds 0,1; ∫u du=1/2.	Find coefficient of sin³x in ∫sin²x cos x dx.	1/3	u=sin x, du=cos x dx; ∫u²du=u³/3.
+44	Choose substitution for √(9+x²): x=3 sin θ or x=3 tan θ? Enter tan.	tan	1+tan²θ=sec²θ removes the radical.	Choose substitution for √(x²−16) on x>4: sin, tan or sec? Enter sec.	sec	x=4sec θ gives √(16tan²θ)=4tan θ on chosen positive range.
+45	In 1/[x(x+3)]=A/x+B/(x+3), find A.	1/3	Set x=0 in 1=A(x+3)+Bx.	For the same decomposition find B.	−1/3	Set x=−3: 1=−3B.
+46	In 1/[x²(x+2)]=A/x+B/x²+C/(x+2), find B.	1/2	Multiply by x²(x+2), then set x=0: 1=2B.	For ∫(2x+3)/(x²+1)dx, coefficient of ln(x²+1)?	1	The term 2x is derivative of x²+1; coefficient 1.
+47	Does ∫₁∞ 1/x dx converge or diverge? Enter diverge/converge.	diverge	Antiderivative ln x grows unboundedly.	Evaluate ∫₀∞ e^(−x) dx.	1	lim b→∞ [−e^(−x)]₀ᵇ=1.
+48	Does ∫₀¹ 1/x² dx converge or diverge?	diverge	lim a→0+ (1/a−1)=∞.	Evaluate ∫₀⁴ 1/√x dx.	4	lim a→0+ (2√4−2√a)=4.
+49	Evaluate lim n→∞ 2/(n+1).	0	Denominator grows without bound while numerator remains fixed.	Does a_n=(−1)^n converge or diverge?	diverge	Terms alternate −1 and +1 forever, so no common limit.
+50	Is a_n=1/n increasing or decreasing for n≥1?	decreasing	1/(n+1)<1/n.	For a_n=2−1/n, give its least upper bound.	2	All terms below 2 approach 2 monotonically.
+51	Compute S₃ for a_n=1/n.	11/6	1+1/2+1/3=6/6+3/6+2/6.	Does Σ from n=1 to ∞ of n/(n+1) converge or diverge?	diverge	Term limit is 1, not zero; nth-term test.
+52	Sum geometric series 4+1+1/4+… .	16/3	First term 4, ratio 1/4; 4/(3/4)=16/3.	Does Σ1/n^(3/4) converge or diverge?	diverge	p=3/4≤1; p-series diverges.
+53	Does Σ1/(n²+5n) converge or diverge?	converge	Compare with 1/n²; positive terms no larger than convergent p-series.	Find limit ratio of a_n=3/(n²+1) to b_n=1/n².	3	Ratio=3n²/(n²+1)→3.
+54	For alternating harmonic series, bound error after 99 terms.	1/100	Next term magnitude=1/100.	Does Σ(−1)^n/n² converge absolutely or conditionally? Enter absolutely/conditionally.	absolutely	The series of absolute values is p-series p=2.
+55	Find ratio-test limit for a_n=4^n/n!.	0	|a_(n+1)/a_n|=4/(n+1)→0.	Find root-test limit for a_n=(5/4)^n.	5/4	Nth root is constant 5/4>1, so diverges.
+56	For Σ1/n², ratio test gives 1. Does the series converge or diverge?	converge	Ratio inconclusive, p-series with p=2 converges.	For Σ(−1)^n/√n, enter absolutely or conditionally.	conditionally	Alternating magnitudes decrease to 0; absolute p=1/2 diverges.
+57	Find derivative at x=1 of x² ln x.	1	2x ln x+x; at 1 equals 1.	Evaluate lim x→0 (e^(2x)−1)/x.	2	L’Hôpital: 2e^(2x)/1→2.
+58	Evaluate ∫₀¹ 6x(x²+1) dx.	9/2	u=x²+1, du=2x dx: 3∫₁² udu=3(4−1)/2.	Evaluate ∫₁∞ 2/x² dx.	2	lim b→∞ [−2/x]₁ᵇ=2.
+59	After mock: derivative of (x+1)^4 at x=0.	4	Chain rule 4(x+1)^3·1; evaluate at zero.	After mock: ∫₀² 3x² dx.	8	[x³]₀²=8.
+60	Retest: limit x→4 of (x²−16)/(x−4).	8	Factor and cancel away from x=4, then x+4→8.	Retest: local minimum of x²−10x+7 has x-coordinate?	5	Derivative 2x−10=0; f″=2>0.

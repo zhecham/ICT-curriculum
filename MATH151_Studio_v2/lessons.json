@@ -1,0 +1,2958 @@
+[
+  {
+    "id": 1,
+    "day": 1,
+    "title": "Arithmetic and signed numbers",
+    "lab": "foundation",
+    "explain": "A negative sign denotes direction on a number line. Multiplication and division precede addition and subtraction; parentheses override the order.",
+    "worked": "−3+2×5=−3+10=7.",
+    "question": "−8+3×4",
+    "answer": "4",
+    "hint": "Multiply 3×4 first, then add −8.",
+    "source": "Foundation supplement",
+    "practice": [
+      {
+        "question": "Evaluate 18−6÷3.",
+        "answer": "16",
+        "hint": "Divide first: 6÷3=2; then 18−2=16."
+      },
+      {
+        "question": "Evaluate −5−(−9).",
+        "answer": "4",
+        "hint": "Subtracting a negative is adding: −5+9=4."
+      },
+      {
+        "question": "Evaluate 7−3(2−6).",
+        "hint": "2−6=−4; 3×(−4)=−12; 7−(−12)=19.",
+        "answer": "19"
+      }
+    ],
+    "guided": {
+      "question": "Evaluate −6+4(3−5).",
+      "steps": "Parentheses: 3−5=−2. Multiply 4×(−2)=−8. Add −6−8.",
+      "answer": "−14"
+    },
+    "transfer": {
+      "question": "Evaluate 7−3(2−6).",
+      "hint": "2−6=−4; 3×(−4)=−12; 7−(−12)=19.",
+      "answer": "19"
+    },
+    "misconception": "A subtraction of a negative changes to addition.",
+    "readingLinks": [],
+    "recall": "Place −3, 0, 2 on a number line; identify which is greater.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 2,
+    "day": 1,
+    "title": "Fractions and ratios",
+    "lab": "foundation",
+    "explain": "A fraction a/b divides a into b equal parts; b cannot be zero. Addition needs a common denominator; division multiplies by the reciprocal.",
+    "worked": "1/2+1/3=3/6+2/6=5/6.",
+    "question": "1/4+1/6",
+    "answer": "5/12",
+    "hint": "Use denominator 12: 3/12+2/12.",
+    "source": "Foundation supplement",
+    "practice": [
+      {
+        "question": "Calculate 3/4−1/6.",
+        "answer": "7/12",
+        "hint": "Common denominator 12: 9/12−2/12=7/12."
+      },
+      {
+        "question": "Calculate (2/3)÷(4/5).",
+        "answer": "5/6",
+        "hint": "Multiply by reciprocal: (2/3)(5/4)=10/12=5/6."
+      },
+      {
+        "question": "Divide 5/6 by 10/9.",
+        "hint": "Multiply by reciprocal: (5/6)(9/10)=45/60=3/4.",
+        "answer": "3/4"
+      }
+    ],
+    "guided": {
+      "question": "Add 3/4 and 2/3.",
+      "steps": "Common denominator 12. Multiply top and bottom of 3/4 by 3, and 2/3 by 4. Add 9/12+8/12.",
+      "answer": "17/12"
+    },
+    "transfer": {
+      "question": "Divide 5/6 by 10/9.",
+      "hint": "Multiply by reciprocal: (5/6)(9/10)=45/60=3/4.",
+      "answer": "3/4"
+    },
+    "misconception": "Never add denominators when adding fractions.",
+    "readingLinks": [],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 3,
+    "day": 1,
+    "title": "Powers, roots and algebra",
+    "lab": "foundation",
+    "explain": "x is an unknown number. x²=x×x; √x is the nonnegative square root. Distribute multiplication over addition; use equal operations on both sides of an equation.",
+    "worked": "3(x−2)=12 → 3x−6=12 → 3x=18 → x=6.",
+    "question": "Solve 2(x+3)=14",
+    "answer": "4",
+    "hint": "Divide by 2, then subtract 3.",
+    "source": "Foundation supplement",
+    "practice": [
+      {
+        "question": "Solve 5x−7=18.",
+        "answer": "5",
+        "hint": "Add 7: 5x=25. Divide by 5."
+      },
+      {
+        "question": "Evaluate √49+2³.",
+        "answer": "15",
+        "hint": "√49=7 and 2³=8; sum 15."
+      },
+      {
+        "question": "Simplify (2³)²/2⁴.",
+        "hint": "Power of power: 2⁶; divide equal bases by subtracting exponents: 2²=4.",
+        "answer": "4"
+      }
+    ],
+    "guided": {
+      "question": "Solve 4(x−1)=20.",
+      "steps": "Divide both sides by 4: x−1=5. Add 1 to both sides. Check 4(6−1)=20.",
+      "answer": "6"
+    },
+    "transfer": {
+      "question": "Simplify (2³)²/2⁴.",
+      "hint": "Power of power: 2⁶; divide equal bases by subtracting exponents: 2²=4.",
+      "answer": "4"
+    },
+    "misconception": "A square root is nonnegative; √(x²)=abs(x).",
+    "readingLinks": [],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 4,
+    "day": 1,
+    "title": "Factorization and equations",
+    "lab": "foundation",
+    "explain": "Factoring reverses expansion. A product equals zero only if a factor equals zero. Difference of squares: a²−b²=(a−b)(a+b).",
+    "worked": "x²−5x+6=(x−2)(x−3), so roots 2 and 3.",
+    "question": "Smaller root of x²−7x+12=0",
+    "answer": "3",
+    "hint": "Factor (x−3)(x−4).",
+    "source": "Foundation supplement",
+    "practice": [
+      {
+        "question": "Find the positive root of x²−9=0.",
+        "answer": "3",
+        "hint": "(x−3)(x+3)=0 gives ±3; choose positive."
+      },
+      {
+        "question": "Find the larger root of x²−9x+20=0.",
+        "answer": "5",
+        "hint": "Factor (x−4)(x−5)=0."
+      },
+      {
+        "question": "Give the smaller root of 2x²−8=0.",
+        "hint": "Divide by 2: x²=4; x=±2. Smaller root −2.",
+        "answer": "−2"
+      }
+    ],
+    "guided": {
+      "question": "Solve x²−x−12=0; give the larger root.",
+      "steps": "Find numbers −4 and 3 with product −12 and sum −1. Factor (x−4)(x+3)=0. Roots 4, −3.",
+      "answer": "4"
+    },
+    "transfer": {
+      "question": "Give the smaller root of 2x²−8=0.",
+      "hint": "Divide by 2: x²=4; x=±2. Smaller root −2.",
+      "answer": "−2"
+    },
+    "misconception": "Keep both roots unless the problem restricts the domain.",
+    "readingLinks": [],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 5,
+    "day": 1,
+    "title": "Functions, domain, range and graphs",
+    "lab": "functions",
+    "explain": "A function assigns exactly one output to each input. Domain means allowed inputs; range means possible outputs. A graph contains points (x,f(x)).",
+    "worked": "f(x)=x², f(−2)=4; domain all real numbers; range y≥0.",
+    "question": "For f(x)=3x−1, find f(4).",
+    "answer": "11",
+    "hint": "Replace x by 4: 12−1.",
+    "source": "Foundation supplement",
+    "practice": [
+      {
+        "question": "If f(x)=x²−3, find f(−4).",
+        "answer": "13",
+        "hint": "(−4)²−3=16−3."
+      },
+      {
+        "question": "What is the minimum output of f(x)=x²+2 on all real x?",
+        "answer": "2",
+        "hint": "x²≥0 and equals 0 at x=0."
+      },
+      {
+        "question": "For g(x)=1/(x−5), what input is forbidden?",
+        "hint": "Denominator must not be zero: x−5=0 at x=5.",
+        "answer": "5"
+      }
+    ],
+    "guided": {
+      "question": "For f(x)=√(x−3), find f(7).",
+      "steps": "Square root requires x−3≥0, so domain [3,∞). Substitute 7−3=4, then √4=2; range [0,∞).",
+      "answer": "2"
+    },
+    "transfer": {
+      "question": "For g(x)=1/(x−5), what input is forbidden?",
+      "hint": "Denominator must not be zero: x−5=0 at x=5.",
+      "answer": "5"
+    },
+    "misconception": "Domain is about inputs, range is about outputs.",
+    "readingLinks": [],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 6,
+    "day": 1,
+    "title": "Lines, polynomials and rational functions",
+    "lab": "functions",
+    "explain": "Slope is change in y divided by change in x. Polynomials use nonnegative integer powers; rational functions are ratios of polynomials. Exclude denominator zeros.",
+    "worked": "For y=2x+1, slope=2 and vertical intercept=1. For 1/(x−3), x=3 is excluded.",
+    "question": "Slope between (1,2) and (3,8)",
+    "answer": "3",
+    "hint": "(8−2)/(3−1)=3.",
+    "source": "Foundation supplement",
+    "practice": [
+      {
+        "question": "For y=−3x+7, find the y-intercept.",
+        "answer": "7",
+        "hint": "At x=0 the output is 7."
+      },
+      {
+        "question": "Which x-value is excluded from the domain of 2/(x+4)?",
+        "answer": "−4",
+        "hint": "The denominator is zero when x=−4."
+      },
+      {
+        "question": "Find y-intercept of y=−3x+7.",
+        "hint": "Set x=0; y=7.",
+        "answer": "7"
+      }
+    ],
+    "guided": {
+      "question": "Find slope between (−1,3) and (2,9).",
+      "steps": "Subtract y values 9−3=6. Subtract x values 2−(−1)=3. Divide 6/3=2.",
+      "answer": "2"
+    },
+    "transfer": {
+      "question": "Find y-intercept of y=−3x+7.",
+      "hint": "Set x=0; y=7.",
+      "answer": "7"
+    },
+    "misconception": "Use matching order in numerator and denominator.",
+    "readingLinks": [],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 7,
+    "day": 2,
+    "title": "Composition and inverses",
+    "lab": "functions",
+    "explain": "Composition f(g(x)) feeds one output into another function. An inverse reverses a one-to-one function; its graph reflects in y=x. Restrict a domain if necessary.",
+    "worked": "f(x)=2x+3 → y=2x+3 → x=(y−3)/2, so f⁻¹(x)=(x−3)/2.",
+    "question": "If f(x)=4x−2, find f⁻¹(10).",
+    "answer": "3",
+    "hint": "Solve 4x−2=10.",
+    "source": "Foundation supplement",
+    "practice": [
+      {
+        "question": "For f(x)=x² and g(x)=x+1, find f(g(3)).",
+        "answer": "16",
+        "hint": "g(3)=4; f(4)=16."
+      },
+      {
+        "question": "If f(x)=3x+6, evaluate f⁻¹(15).",
+        "answer": "3",
+        "hint": "Solve 3x+6=15 → x=3."
+      },
+      {
+        "question": "For f(x)=5x+1, find f⁻¹(21).",
+        "hint": "Solve 5x+1=21; subtract 1 and divide by 5.",
+        "answer": "4"
+      }
+    ],
+    "guided": {
+      "question": "For f(x)=3x−2 and g(x)=x², find f(g(2)).",
+      "steps": "Start inside: g(2)=4. Feed 4 into f: 3(4)−2=10.",
+      "answer": "10"
+    },
+    "transfer": {
+      "question": "For f(x)=5x+1, find f⁻¹(21).",
+      "hint": "Solve 5x+1=21; subtract 1 and divide by 5.",
+      "answer": "4"
+    },
+    "misconception": "An inverse function is not the reciprocal of a function.",
+    "readingLinks": [
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 50,
+        "end": 52
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 8,
+    "day": 2,
+    "title": "Exponentials and logarithms",
+    "lab": "functions",
+    "explain": "An exponential has the variable in the exponent. log_b(x)=y means bʸ=x; b>0, b≠1, x>0. ln uses base e. Logs turn products into sums and powers into factors.",
+    "worked": "ln(e³)=3; log₂(8)=3 because 2³=8.",
+    "question": "log₂(32)",
+    "answer": "5",
+    "hint": "2⁵=32.",
+    "source": "Foundation supplement",
+    "practice": [
+      {
+        "question": "Evaluate ln(e⁴).",
+        "answer": "4",
+        "hint": "ln and e^x are inverse functions."
+      },
+      {
+        "question": "Evaluate log₃(1/9).",
+        "answer": "−2",
+        "hint": "3⁻²=1/9."
+      },
+      {
+        "question": "Evaluate ln(e⁻²).",
+        "hint": "Natural logarithm reverses exponential: ln(e^u)=u.",
+        "answer": "−2"
+      }
+    ],
+    "guided": {
+      "question": "Solve 2ˣ=16.",
+      "steps": "Write 16 as 2⁴. Equal positive bases other than 1 have equal exponents.",
+      "answer": "4"
+    },
+    "transfer": {
+      "question": "Evaluate ln(e⁻²).",
+      "hint": "Natural logarithm reverses exponential: ln(e^u)=u.",
+      "answer": "−2"
+    },
+    "misconception": "ln(a+b) is not ln a + ln b.",
+    "readingLinks": [],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 9,
+    "day": 2,
+    "title": "Trigonometry and inverse trigonometry",
+    "lab": "functions",
+    "explain": "On the unit circle cos θ is horizontal and sin θ vertical coordinate. Radians measure arc length on radius 1. tan=sin/cos; sec, csc, cot are reciprocals. sin²+cos²=1. Inverse trig uses restricted ranges.",
+    "worked": "sin(π/6)=1/2; arcsin(1/2)=π/6. arcsin range [−π/2,π/2], arctan range (−π/2,π/2).",
+    "question": "cos(π) ",
+    "answer": "−1",
+    "hint": "The unit-circle point is (−1,0).",
+    "source": "Foundation supplement",
+    "practice": [
+      {
+        "question": "Evaluate sin(π/2).",
+        "answer": "1",
+        "hint": "At a quarter turn the unit-circle y-coordinate is 1."
+      },
+      {
+        "question": "Evaluate tan(π/4).",
+        "answer": "1",
+        "hint": "The sine and cosine are equal and nonzero."
+      },
+      {
+        "question": "Evaluate arccos(0) in units of π (give coefficient).",
+        "hint": "Principal arccos range [0,π]; cos(π/2)=0.",
+        "answer": "1/2"
+      }
+    ],
+    "guided": {
+      "question": "Find sin(π/3) squared plus cos(π/3) squared.",
+      "steps": "Unit circle: sin=√3/2, cos=1/2. Square each: 3/4+1/4.",
+      "answer": "1"
+    },
+    "transfer": {
+      "question": "Evaluate arccos(0) in units of π (give coefficient).",
+      "hint": "Principal arccos range [0,π]; cos(π/2)=0.",
+      "answer": "1/2"
+    },
+    "misconception": "Use radians for calculus formulas, and principal inverse ranges.",
+    "readingLinks": [],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 10,
+    "day": 2,
+    "title": "Limits graphically and numerically",
+    "lab": "limits",
+    "explain": "A limit describes what outputs approach as inputs approach a point, not necessarily the function value there. Left and right limits must agree for a finite two-sided limit.",
+    "worked": "(x³−1)/(x−1)=x²+x+1 for x≠1; as x→1, limit=3 even though original is undefined.",
+    "question": "lim x→2 of (x²−4)/(x−2)",
+    "answer": "4",
+    "hint": "Factor and cancel x−2 away from 2.",
+    "source": "Limits pp. 1–7",
+    "practice": [
+      {
+        "question": "For x≠1, f(x)=(x²−1)/(x−1). Find its limit at 1.",
+        "answer": "2",
+        "hint": "Cancel x−1 to obtain x+1; approach 1."
+      },
+      {
+        "question": "For f(x)=x²+2, find the limit as x approaches −2.",
+        "answer": "6",
+        "hint": "Polynomial is continuous: (−2)²+2=6."
+      },
+      {
+        "question": "Find lim x→0 abs(x)/x; answer DNE if absent.",
+        "hint": "From right abs(x)/x=1; from left =−1. Unequal finite limits.",
+        "answer": "DNE"
+      }
+    ],
+    "guided": {
+      "question": "Find lim x→2 (x²−4)/(x−2).",
+      "steps": "At 2 the quotient is undefined. For x≠2 factor (x−2)(x+2), cancel, then x+2 approaches 4 from both sides.",
+      "answer": "4"
+    },
+    "transfer": {
+      "question": "Find lim x→0 abs(x)/x; answer DNE if absent.",
+      "hint": "From right abs(x)/x=1; from left =−1. Unequal finite limits.",
+      "answer": "DNE"
+    },
+    "misconception": "The limit may exist even if the original value does not.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 2 (1).pdf",
+        "start": 1,
+        "end": 7
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 11,
+    "day": 2,
+    "title": "Limit laws and algebraic techniques",
+    "lab": "limits",
+    "explain": "For finite limits use sum, product and quotient laws (nonzero limiting denominator). Try direct substitution; if 0/0, factor or multiply by a conjugate before retrying.",
+    "worked": "lim x→0 (√(1+x)−1)/x = lim 1/(√(1+x)+1)=1/2.",
+    "question": "lim x→3 (x²−9)/(x−3)",
+    "answer": "6",
+    "hint": "Cancel x−3 after factoring.",
+    "source": "Limits pp. 8–25",
+    "practice": [
+      {
+        "question": "Evaluate lim x→0 (√(9+x)−3)/x.",
+        "answer": "1/6",
+        "hint": "Multiply by conjugate: 1/(√(9+x)+3)→1/6."
+      },
+      {
+        "question": "Evaluate lim x→2 (x³−8)/(x−2).",
+        "answer": "12",
+        "hint": "Factor difference of cubes: x²+2x+4→4+4+4."
+      },
+      {
+        "question": "Find lim x→4 (x²−16)/(x−4).",
+        "hint": "Factor numerator; cancel x−4 for x≠4; evaluate x+4.",
+        "answer": "8"
+      }
+    ],
+    "guided": {
+      "question": "Find lim x→0 (√(9+x)−3)/x.",
+      "steps": "Multiply top and bottom by √(9+x)+3. Numerator becomes x. Cancel nonzero x; substitute 0 to get 1/(3+3).",
+      "answer": "1/6"
+    },
+    "transfer": {
+      "question": "Find lim x→4 (x²−16)/(x−4).",
+      "hint": "Factor numerator; cancel x−4 for x≠4; evaluate x+4.",
+      "answer": "8"
+    },
+    "misconception": "0/0 is an indeterminate form, not an answer.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 2 (1).pdf",
+        "start": 8,
+        "end": 17
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 12,
+    "day": 2,
+    "title": "Squeeze theorem and special limits",
+    "lab": "limits",
+    "explain": "If g≤f≤h near a point and g,h approach the same L, f approaches L. In radians, lim sin x/x=1 as x→0.",
+    "worked": "−x²≤x²sin(1/x)≤x², hence limit 0 at x=0.",
+    "question": "lim x→0 sin(4x)/x",
+    "answer": "4",
+    "hint": "Rewrite as 4·sin(4x)/(4x).",
+    "source": "Limits pp. 8–25",
+    "practice": [
+      {
+        "question": "Evaluate lim x→0 x²cos(1/x).",
+        "answer": "0",
+        "hint": "Bound between −x² and x²; both approach zero."
+      },
+      {
+        "question": "Evaluate lim x→0 sin(7x)/(2x).",
+        "answer": "7/2",
+        "hint": "Rewrite as (7/2)·sin(7x)/(7x)."
+      },
+      {
+        "question": "Find lim x→0 sin(7x)/(2x).",
+        "hint": "Rewrite as (7/2)·sin(7x)/(7x), whose second factor tends to 1.",
+        "answer": "7/2"
+      }
+    ],
+    "guided": {
+      "question": "Find lim x→0 x²cos(5/x).",
+      "steps": "Cosine stays between −1 and 1; multiply by x²≥0. Both bounding functions ±x² approach zero. Squeeze theorem.",
+      "answer": "0"
+    },
+    "transfer": {
+      "question": "Find lim x→0 sin(7x)/(2x).",
+      "hint": "Rewrite as (7/2)·sin(7x)/(7x), whose second factor tends to 1.",
+      "answer": "7/2"
+    },
+    "misconception": "The sine limit uses radians and a matching argument.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 2 (1).pdf",
+        "start": 18,
+        "end": 25
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 13,
+    "day": 3,
+    "title": "Infinite limits and asymptotes",
+    "lab": "limits",
+    "explain": "A vertical asymptote occurs when a one-sided function value grows without bound. Horizontal asymptotes are finite limits at ±∞. Compare leading powers for rational functions; infinity is not a number.",
+    "worked": "(2x²+1)/(x²−4)→2 as x→±∞; vertical asymptotes x=±2.",
+    "question": "lim x→∞ (3x+1)/(x+2)",
+    "answer": "3",
+    "hint": "Divide numerator and denominator by x.",
+    "source": "Limits pp. 40–63",
+    "practice": [
+      {
+        "question": "Find the horizontal asymptote y-value of (7x²+2)/(2x²−1).",
+        "answer": "7/2",
+        "hint": "Divide by x²; leading coefficient ratio 7/2."
+      },
+      {
+        "question": "Find the vertical asymptote x-coordinate of 1/(x−5).",
+        "answer": "5",
+        "hint": "At x=5 the denominator approaches zero and the numerator remains 1."
+      },
+      {
+        "question": "Find lim x→1⁺ 1/(x−1); answer +infinity or −infinity.",
+        "hint": "Denominator is small positive; reciprocal grows without bound.",
+        "answer": "+infinity"
+      }
+    ],
+    "guided": {
+      "question": "Find horizontal asymptote y for (4x²+1)/(2x²−3).",
+      "steps": "Divide both by x²; inverse powers tend to 0; leading coefficient ratio 4/2.",
+      "answer": "2"
+    },
+    "transfer": {
+      "question": "Find lim x→1⁺ 1/(x−1); answer +infinity or −infinity.",
+      "hint": "Denominator is small positive; reciprocal grows without bound.",
+      "answer": "+infinity"
+    },
+    "misconception": "A zero denominator may be a removable hole instead of an asymptote.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 2 (1).pdf",
+        "start": 40,
+        "end": 63
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 14,
+    "day": 3,
+    "title": "Continuity and discontinuities",
+    "lab": "limits",
+    "explain": "Continuity at c requires f(c) defined, a finite limit at c, and equality. A hole is removable, unequal finite sides a jump, unbounded behavior infinite discontinuity. Endpoint continuity uses the interior side; continuous compositions remain continuous where defined.",
+    "worked": "For f(x)=(x²−1)/(x−1) away from 1, assign f(1)=2 to repair the hole.",
+    "question": "What value repairs (x²−16)/(x−4) at 4?",
+    "answer": "8",
+    "hint": "Cancel x−4, then evaluate x+4.",
+    "source": "Limits pp. 26–39",
+    "practice": [
+      {
+        "question": "What value of f(2) makes f(x)=(x²−4)/(x−2) for x≠2 continuous?",
+        "answer": "4",
+        "hint": "For x≠2 the expression is x+2. Its limit at 2 is 4."
+      },
+      {
+        "question": "For f(x)=|x|, is f continuous at zero? Enter yes or no.",
+        "answer": "yes",
+        "hint": "The two one-sided limits are 0 and f(0)=0."
+      },
+      {
+        "question": "Make f(x)=2x for x<2 and f(x)=x+k for x≥2 continuous.",
+        "hint": "Left limit 4; right limit and value 2+k. Solve 2+k=4.",
+        "answer": "2"
+      }
+    ],
+    "guided": {
+      "question": "Make f(x)=x+2 for x≠1 and f(1)=k continuous.",
+      "steps": "Both sides approach 3. Continuity additionally requires value f(1)=k to equal 3.",
+      "answer": "3"
+    },
+    "transfer": {
+      "question": "Make f(x)=2x for x<2 and f(x)=x+k for x≥2 continuous.",
+      "hint": "Left limit 4; right limit and value 2+k. Solve 2+k=4.",
+      "answer": "2"
+    },
+    "misconception": "Checking just the function value does not establish continuity.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 2 (1).pdf",
+        "start": 18,
+        "end": 33
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 15,
+    "day": 3,
+    "title": "Intermediate value theorem",
+    "lab": "limits",
+    "explain": "If f is continuous on [a,b], every value between f(a) and f(b) occurs at some point in the interval. Opposite signs guarantee a zero, not uniqueness.",
+    "worked": "f(x)=x³−2: f(1)=−1, f(2)=6, so a zero exists between 1 and 2.",
+    "question": "For x²−5, give the sign of f(3): positive or negative.",
+    "answer": "positive",
+    "hint": "9−5=4; together with f(2)=−1 this guarantees a root.",
+    "source": "Limits pp. 26–39",
+    "practice": [
+      {
+        "question": "For f(x)=x³−10 on [2,3], evaluate f(2).",
+        "answer": "−2",
+        "hint": "8−10=−2; f(3)=17, so IVT gives a root."
+      },
+      {
+        "question": "For f(x)=x²+1, can IVT prove a zero on [−1,1]? yes/no.",
+        "answer": "no",
+        "hint": "All values are at least 1, so no zero exists."
+      },
+      {
+        "question": "Does IVT guarantee a root for 1/x on [−1,1]?",
+        "hint": "Although endpoint signs differ, 1/x is undefined at zero; continuity hypothesis fails.",
+        "answer": "no"
+      }
+    ],
+    "guided": {
+      "question": "Does IVT guarantee a root for f=x³−5 on [1,2]? Answer yes or no.",
+      "steps": "Polynomial is continuous; f(1)=−4, f(2)=3. Zero is strictly between the endpoint outputs.",
+      "answer": "yes"
+    },
+    "transfer": {
+      "question": "Does IVT guarantee a root for 1/x on [−1,1]?",
+      "hint": "Although endpoint signs differ, 1/x is undefined at zero; continuity hypothesis fails.",
+      "answer": "no"
+    },
+    "misconception": "IVT guarantees existence, not uniqueness, and requires continuity.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 2 (1).pdf",
+        "start": 34,
+        "end": 39
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 16,
+    "day": 3,
+    "title": "Tangent lines, velocity and derivative definition",
+    "lab": "derivative",
+    "explain": "Average change is (f(x+h)−f(x))/h. As nonzero h approaches 0 this becomes instantaneous slope f′(x), also written dy/dx. For position versus time this is velocity.",
+    "worked": "For x², expand (x+h)²−x²=2xh+h²; divide by h →2x+h; limit=2x.",
+    "question": "Slope of x² at x=3",
+    "answer": "6",
+    "hint": "Use 2x at x=3.",
+    "source": "Differentiation pp. 1–10",
+    "practice": [
+      {
+        "question": "For f(x)=x², compute average slope from x=2 to x=3.",
+        "answer": "5",
+        "hint": "(9−4)/(3−2)=5."
+      },
+      {
+        "question": "For position s(t)=t²+3t, find velocity at t=2.",
+        "answer": "7",
+        "hint": "s′(t)=2t+3, so s′(2)=7."
+      },
+      {
+        "question": "Position s(t)=t²+3t. Find velocity at t=2.",
+        "hint": "Derivative 2t+3, substitute t=2.",
+        "answer": "7"
+      }
+    ],
+    "guided": {
+      "question": "Use first principles to find f′(2) for f=x².",
+      "steps": "Compute [(2+h)²−4]/h=(4h+h²)/h=4+h for h≠0. Take h→0.",
+      "answer": "4"
+    },
+    "transfer": {
+      "question": "Position s(t)=t²+3t. Find velocity at t=2.",
+      "hint": "Derivative 2t+3, substitute t=2.",
+      "answer": "7"
+    },
+    "misconception": "A secant uses two distinct points; a derivative is the limiting slope.",
+    "readingLinks": [
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 1,
+        "end": 4
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 17,
+    "day": 3,
+    "title": "Differentiability and basic rules",
+    "lab": "derivative",
+    "explain": "Differentiability implies continuity, not conversely; corners and vertical tangents can fail. Constants differentiate to 0; d(xⁿ)/dx=nxⁿ⁻¹ where defined. Differentiate sums term by term.",
+    "worked": "d(3x⁴−2x+7)/dx=12x³−2.",
+    "question": "Derivative of x³ at x=2",
+    "answer": "12",
+    "hint": "3x²=12.",
+    "source": "Differentiation pp. 1–10",
+    "practice": [
+      {
+        "question": "Find the derivative of 5x³−4x at x=1.",
+        "answer": "11",
+        "hint": "15x²−4 at 1 is 11."
+      },
+      {
+        "question": "Is |x| differentiable at x=0? yes/no.",
+        "answer": "no",
+        "hint": "Left derivative −1 and right derivative +1 differ."
+      },
+      {
+        "question": "Does abs(x) have a derivative at 0? Answer yes/no.",
+        "hint": "Left slope −1, right slope +1; the one-sided derivatives disagree.",
+        "answer": "no"
+      }
+    ],
+    "guided": {
+      "question": "Differentiate 5x³−4x+9 at x=2.",
+      "steps": "Power rule gives 15x²; linear term gives −4; constant gives 0. At 2: 60−4.",
+      "answer": "56"
+    },
+    "transfer": {
+      "question": "Does abs(x) have a derivative at 0? Answer yes/no.",
+      "hint": "Left slope −1, right slope +1; the one-sided derivatives disagree.",
+      "answer": "no"
+    },
+    "misconception": "Continuous functions can have corners and fail differentiability.",
+    "readingLinks": [
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 5,
+        "end": 10
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 18,
+    "day": 3,
+    "title": "Product, quotient and higher derivatives",
+    "lab": "derivative",
+    "explain": "For products (uv)′=u′v+uv′. For quotients (u/v)′=(u′v−uv′)/v² with v≠0. f″ differentiates f′ and can represent acceleration.",
+    "worked": "For x²(x+1), derivative 2x(x+1)+x²=3x²+2x. Second derivative 6x+2.",
+    "question": "Second derivative of x⁴ at x=2",
+    "answer": "48",
+    "hint": "First 4x³, then 12x².",
+    "source": "Differentiation pp. 11–19",
+    "practice": [
+      {
+        "question": "Find derivative of x²(x+2) at x=1.",
+        "answer": "7",
+        "hint": "Product rule: 2x(x+2)+x²; at 1 gives 6+1."
+      },
+      {
+        "question": "Find derivative of x/(x+1) at x=1.",
+        "answer": "1/4",
+        "hint": "Quotient rule: ((x+1)−x)/(x+1)²=1/(x+1)²."
+      },
+      {
+        "question": "Find f″(2) for f=x⁵.",
+        "hint": "First derivative 5x⁴; second 20x³; at 2 gives 160.",
+        "answer": "160"
+      }
+    ],
+    "guided": {
+      "question": "Find derivative of x²/(x+1) at x=1.",
+      "steps": "Quotient rule numerator 2x(x+1)−x², denominator (x+1)². At 1: (4−1)/4.",
+      "answer": "3/4"
+    },
+    "transfer": {
+      "question": "Find f″(2) for f=x⁵.",
+      "hint": "First derivative 5x⁴; second 20x³; at 2 gives 160.",
+      "answer": "160"
+    },
+    "misconception": "Do not differentiate a product by multiplying the derivatives.",
+    "readingLinks": [
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 11,
+        "end": 15
+      },
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 19,
+        "end": 19
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 19,
+    "day": 4,
+    "title": "Chain rule and nested functions",
+    "lab": "derivative",
+    "explain": "For f(g(x)), differentiate the outer function at the inner expression, then multiply by the inner derivative. Repeat for multiple layers.",
+    "worked": "d(3x²+1)⁴/dx=4(3x²+1)³·6x.",
+    "question": "Derivative of (2x+1)³ at x=1",
+    "answer": "54",
+    "hint": "3(3)²×2=54.",
+    "source": "Differentiation pp. 20–29; supplement as needed",
+    "practice": [
+      {
+        "question": "Differentiate (x²+1)³ and evaluate at x=1.",
+        "answer": "24",
+        "hint": "3(x²+1)²·2x=3·4·2."
+      },
+      {
+        "question": "Differentiate √(3x+1) and evaluate at x=1.",
+        "answer": "3/4",
+        "hint": "(1/2)(3x+1)^−1/2·3=3/(2√4)."
+      },
+      {
+        "question": "Find derivative of √(4x+5) at x=1.",
+        "hint": "Chain rule: 4/(2√(4x+5))=2/√9=2/3.",
+        "answer": "2/3"
+      }
+    ],
+    "guided": {
+      "question": "Find derivative of (x²+1)³ at x=2.",
+      "steps": "Outer derivative 3(x²+1)²; inner derivative 2x. At 2: 3·25·4.",
+      "answer": "300"
+    },
+    "transfer": {
+      "question": "Find derivative of √(4x+5) at x=1.",
+      "hint": "Chain rule: 4/(2√(4x+5))=2/√9=2/3.",
+      "answer": "2/3"
+    },
+    "misconception": "The chain rule must include the inner derivative.",
+    "readingLinks": [
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 20,
+        "end": 26
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 20,
+    "day": 4,
+    "title": "Trigonometric derivatives",
+    "lab": "derivative",
+    "explain": "In radians: sin′=cos, cos′=−sin, tan′=sec², cot′=−csc², sec′=sec tan, csc′=−csc cot. Use the chain rule for inner expressions.",
+    "worked": "d sin(3x)/dx=3cos(3x).",
+    "question": "Derivative of sin(5x) at 0",
+    "answer": "5",
+    "hint": "5cos(0)=5.",
+    "source": "Differentiation pp. 20–29; supplement as needed",
+    "practice": [
+      {
+        "question": "Find derivative of cos(2x) at x=π/4.",
+        "answer": "−2",
+        "hint": "−2 sin(2x)=−2sin(π/2)."
+      },
+      {
+        "question": "Find derivative of tan(4x) at x=0.",
+        "answer": "4",
+        "hint": "4sec²(0)=4."
+      },
+      {
+        "question": "Find derivative of tan(3x) at x=0.",
+        "hint": "3sec²(3x); sec(0)=1.",
+        "answer": "3"
+      }
+    ],
+    "guided": {
+      "question": "Find derivative of cos(2x) at x=π/4.",
+      "steps": "Derivative −2sin(2x). At π/4, sin(π/2)=1.",
+      "answer": "−2"
+    },
+    "transfer": {
+      "question": "Find derivative of tan(3x) at x=0.",
+      "hint": "3sec²(3x); sec(0)=1.",
+      "answer": "3"
+    },
+    "misconception": "The derivative of cosine has a negative sign.",
+    "readingLinks": [
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 16,
+        "end": 18
+      },
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 26,
+        "end": 26
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 21,
+    "day": 4,
+    "title": "Exponential and logarithmic derivatives",
+    "lab": "derivative",
+    "explain": "d(eᵘ)/dx=eᵘu′; d(aᵘ)/dx=aᵘln(a)u′. d ln∣u∣/dx=u′/u for u≠0. For log base a divide by ln a.",
+    "worked": "d ln(x²+1)/dx=2x/(x²+1).",
+    "question": "Derivative of ln(2x) at x=2",
+    "answer": "1/2",
+    "hint": "2/(2x)=1/x.",
+    "source": "Differentiation pp. 20–29; supplement as needed",
+    "practice": [
+      {
+        "question": "Find derivative of e^(3x) at x=0.",
+        "answer": "3",
+        "hint": "3e^(3x) at zero is 3."
+      },
+      {
+        "question": "Find derivative of ln(x²+4) at x=2.",
+        "answer": "1/2",
+        "hint": "2x/(x²+4)=4/8."
+      },
+      {
+        "question": "Find derivative of ln(x²+4) at x=2.",
+        "hint": "Derivative 2x/(x²+4); substitute x=2: 4/8.",
+        "answer": "1/2"
+      }
+    ],
+    "guided": {
+      "question": "Find derivative of e^(2x) at x=0.",
+      "steps": "Differentiate exponent 2x to obtain 2, multiply by e^(2x); at zero e⁰=1.",
+      "answer": "2"
+    },
+    "transfer": {
+      "question": "Find derivative of ln(x²+4) at x=2.",
+      "hint": "Derivative 2x/(x²+4); substitute x=2: 4/8.",
+      "answer": "1/2"
+    },
+    "misconception": "Logarithmic derivatives require the argument to be in its domain.",
+    "readingLinks": [
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 9,
+        "end": 10
+      },
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 26,
+        "end": 29
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 22,
+    "day": 4,
+    "title": "Implicit and logarithmic differentiation",
+    "lab": "derivative",
+    "explain": "When y depends on x, differentiating y² gives 2yy′. Differentiate both sides and isolate y′. For variable powers, take logs first on a valid domain.",
+    "worked": "x²+y²=25 →2x+2yy′=0 →y′=−x/y. For y=xˣ, x>0, ln y=x ln x →y′=xˣ(ln x+1).",
+    "question": "Circle slope at (3,4)",
+    "answer": "−3/4",
+    "hint": "Substitute into −x/y.",
+    "source": "Differentiation pp. 30–49",
+    "practice": [
+      {
+        "question": "For x²+4y²=20, find dy/dx at (2,2).",
+        "answer": "−1/4",
+        "hint": "2x+8yy′=0 → y′=−x/(4y)=−2/8."
+      },
+      {
+        "question": "For y=x^x (x>0), evaluate y′ at x=1.",
+        "answer": "1",
+        "hint": "Log differentiate: y′=x^x(ln x+1), at 1 equals 1."
+      },
+      {
+        "question": "For y=xˣ, find y′ at x=1.",
+        "hint": "ln y=x ln x; y′/y=ln x+1. At 1, y=1 and ln1=0.",
+        "answer": "1"
+      }
+    ],
+    "guided": {
+      "question": "Find dy/dx for x²+xy+y²=7 at (1,2).",
+      "steps": "Differentiate: 2x+y+xy′+2yy′=0. Collect y′: (x+2y)y′=−2x−y. Substitute.",
+      "answer": "−4/5"
+    },
+    "transfer": {
+      "question": "For y=xˣ, find y′ at x=1.",
+      "hint": "ln y=x ln x; y′/y=ln x+1. At 1, y=1 and ln1=0.",
+      "answer": "1"
+    },
+    "misconception": "When differentiating y expressions, remember y depends on x.",
+    "readingLinks": [
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 30,
+        "end": 49
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 23,
+    "day": 4,
+    "title": "Inverse trigonometric derivatives",
+    "lab": "derivative",
+    "explain": "arcsin′ u=u′/√(1−u²); arccos has opposite sign; arctan′ u=u′/(1+u²); arccot has opposite sign under the usual decreasing convention; arcsec′ u=u′/(∣u∣√(u²−1)), arccsc has opposite sign. Respect domains.",
+    "worked": "d arctan(2x)/dx=2/(1+4x²).",
+    "question": "Derivative of arctan(3x) at 0",
+    "answer": "3",
+    "hint": "3/(1+0)=3.",
+    "source": "Differentiation pp. 50–59",
+    "practice": [
+      {
+        "question": "Find derivative of arcsin(x/2) at 0.",
+        "answer": "1/2",
+        "hint": "(1/2)/√(1−(x/2)²) at zero equals 1/2."
+      },
+      {
+        "question": "Find derivative of arccos x at 0.",
+        "answer": "−1",
+        "hint": "−1/√(1−x²) at zero equals −1."
+      },
+      {
+        "question": "Find derivative of arccos(x/2) at x=0.",
+        "hint": "−(1/2)/√(1−x²/4); at zero gives −1/2.",
+        "answer": "−1/2"
+      }
+    ],
+    "guided": {
+      "question": "Find derivative of arcsin(2x) at x=0.",
+      "steps": "Use u′/√(1−u²) with u=2x; at zero 2/1.",
+      "answer": "2"
+    },
+    "transfer": {
+      "question": "Find derivative of arccos(x/2) at x=0.",
+      "hint": "−(1/2)/√(1−x²/4); at zero gives −1/2.",
+      "answer": "−1/2"
+    },
+    "misconception": "Inverse trig notation sin⁻¹ means arcsin here, not reciprocal.",
+    "readingLinks": [
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 50,
+        "end": 59
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 24,
+    "day": 4,
+    "title": "Related rates",
+    "lab": "derivative",
+    "explain": "Write an equation linking quantities, differentiate with respect to time before substituting instant values, then solve for the unknown rate. Track units.",
+    "worked": "Circle A=πr² →dA/dt=2πr dr/dt. At r=3, dr/dt=2, rate=12π.",
+    "question": "For r=2 and dr/dt=3, find dA/dt divided by π.",
+    "answer": "12",
+    "hint": "2×2×3=12.",
+    "source": "Related rates supplement; official outcome 7",
+    "practice": [
+      {
+        "question": "A square has side 5 cm increasing at 2 cm/s. Area rate in cm²/s?",
+        "answer": "20",
+        "hint": "A=s², dA/dt=2s ds/dt=2·5·2."
+      },
+      {
+        "question": "A cube has side 3 cm increasing at 1 cm/s. Volume rate in cm³/s?",
+        "answer": "27",
+        "hint": "V=s³, dV/dt=3s² ds/dt=3·9·1."
+      },
+      {
+        "question": "A ladder length 5 has base x=3, height y=4, dx/dt=2. Find dy/dt.",
+        "hint": "x²+y²=25; 2x dx/dt+2y dy/dt=0. Thus dy/dt=−3·2/4.",
+        "answer": "−3/2"
+      }
+    ],
+    "guided": {
+      "question": "A sphere radius is 2 and grows at 3 units/s. Find dV/dt divided by π.",
+      "steps": "V=4πr³/3. Differentiate in time: dV/dt=4πr²dr/dt. Substitute 4·4·3.",
+      "answer": "48"
+    },
+    "transfer": {
+      "question": "A ladder length 5 has base x=3, height y=4, dx/dt=2. Find dy/dt.",
+      "hint": "x²+y²=25; 2x dx/dt+2y dy/dt=0. Thus dy/dt=−3·2/4.",
+      "answer": "−3/2"
+    },
+    "misconception": "Substitute instantaneous values only after differentiating the relationship.",
+    "readingLinks": [
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 30,
+        "end": 42
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 25,
+    "day": 5,
+    "title": "Rolle and mean value theorems",
+    "lab": "derivative",
+    "explain": "Continuity on [a,b] and differentiability on (a,b) imply some c with f′(c)=(f(b)−f(a))/(b−a). Rolle additionally requires equal endpoint values, giving f′(c)=0.",
+    "worked": "f=x² on [1,3]: average slope=(9−1)/2=4; 2c=4 →c=2.",
+    "question": "MVT point for x² on [0,6]",
+    "answer": "3",
+    "hint": "Average slope 6; solve 2c=6.",
+    "source": "Differentiation pp. 60–69",
+    "practice": [
+      {
+        "question": "For x²−4x on [0,4], find the Rolle point c.",
+        "answer": "2",
+        "hint": "Endpoints both 0; derivative 2x−4 vanishes at 2."
+      },
+      {
+        "question": "For x³ on [0,2], what is the average slope?",
+        "answer": "4",
+        "hint": "(8−0)/(2−0)=4; MVT equates this to some f′(c)."
+      },
+      {
+        "question": "Find Rolle point for f=x²−4x on [0,4].",
+        "hint": "Both endpoints are zero; polynomial meets hypotheses. Set 2c−4=0.",
+        "answer": "2"
+      }
+    ],
+    "guided": {
+      "question": "Find MVT c for f=x² on [2,6].",
+      "steps": "Continuous and differentiable polynomial. Average slope (36−4)/(6−2)=8. Solve f′(c)=2c=8.",
+      "answer": "4"
+    },
+    "transfer": {
+      "question": "Find Rolle point for f=x²−4x on [0,4].",
+      "hint": "Both endpoints are zero; polynomial meets hypotheses. Set 2c−4=0.",
+      "answer": "2"
+    },
+    "misconception": "The theorem hypotheses matter even if an algebraic c exists.",
+    "readingLinks": [
+      {
+        "file": "DIFFERENTIATION.pdf",
+        "start": 60,
+        "end": 69
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 26,
+    "day": 5,
+    "title": "Linearization, differentials and Newton method",
+    "lab": "derivative",
+    "explain": "L(x)=f(a)+f′(a)(x−a) estimates nearby outputs. dy=f′(a)dx approximates change. Newton iterates x_next=x−f(x)/f′(x), when derivative nonzero; convergence not guaranteed.",
+    "worked": "√4.1≈2+(1/4)(0.1)=2.025. For x²−2 starting 1, next=1−(−1)/2=1.5.",
+    "question": "Newton next value for x²−9 starting at 4",
+    "answer": "25/8",
+    "hint": "4−7/8=25/8.",
+    "source": "Applications pp. 1–16; Newton supplement",
+    "practice": [
+      {
+        "question": "Use linearization at 9 to estimate √9.12.",
+        "answer": "3.02",
+        "hint": "L(x)=3+(x−9)/6; add 0.12/6=0.02."
+      },
+      {
+        "question": "Newton step for x²−4 starting at x=3.",
+        "answer": "13/6",
+        "hint": "x_new=3−(9−4)/6=18/6−5/6."
+      },
+      {
+        "question": "Newton step for f=x²−5 with x₀=2.",
+        "hint": "f(2)=−1, f′(2)=4. x₁=2−(−1)/4.",
+        "answer": "9/4"
+      }
+    ],
+    "guided": {
+      "question": "Use linearization at 9 to estimate √9.12.",
+      "steps": "f(9)=3, f′(9)=1/6. L(9.12)=3+0.12/6=3.02.",
+      "answer": "3.02"
+    },
+    "transfer": {
+      "question": "Newton step for f=x²−5 with x₀=2.",
+      "hint": "f(2)=−1, f′(2)=4. x₁=2−(−1)/4.",
+      "answer": "9/4"
+    },
+    "misconception": "The approximation improves locally, but Newton convergence is not guaranteed.",
+    "readingLinks": [
+      {
+        "file": "APPLICATION OF DIFFERENTIATION.pdf",
+        "start": 1,
+        "end": 16
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 27,
+    "day": 5,
+    "title": "Indeterminate forms and L’Hôpital",
+    "lab": "limits",
+    "explain": "For 0/0 or ∞/∞, with differentiability and rule hypotheses satisfied, the limit of f′/g′ can give the quotient limit. Other forms 0·∞, ∞−∞, 0⁰, 1∞, ∞⁰ must be transformed first; use logs for powers.",
+    "worked": "lim x→0 (eˣ−1)/x = lim eˣ/1=1. Do not use the rule on nonindeterminate ratios.",
+    "question": "lim x→0 (1−cos x)/x²",
+    "answer": "1/2",
+    "hint": "Differentiate twice: cos x/2 →1/2.",
+    "source": "Applications pp. 17–56",
+    "practice": [
+      {
+        "question": "Evaluate lim x→0 ln(1+x)/x.",
+        "answer": "1",
+        "hint": "0/0; derivatives 1/(1+x) and 1, limit 1."
+      },
+      {
+        "question": "Evaluate lim x→∞ x/e^x.",
+        "answer": "0",
+        "hint": "∞/∞; derivative quotient 1/e^x→0."
+      },
+      {
+        "question": "Find lim x→0⁺ x ln x.",
+        "hint": "Rewrite ln x/(1/x), form −∞/∞. Differentiate quotient: (1/x)/(−1/x²)=−x→0.",
+        "answer": "0"
+      }
+    ],
+    "guided": {
+      "question": "Find lim x→∞ ln x/x.",
+      "steps": "Form ∞/∞. Apply L’Hôpital on positive x: derivative quotient (1/x)/1 tends to 0.",
+      "answer": "0"
+    },
+    "transfer": {
+      "question": "Find lim x→0⁺ x ln x.",
+      "hint": "Rewrite ln x/(1/x), form −∞/∞. Differentiate quotient: (1/x)/(−1/x²)=−x→0.",
+      "answer": "0"
+    },
+    "misconception": "Only use L’Hôpital directly on 0/0 or ∞/∞ after checking conditions.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 2 (1).pdf",
+        "start": 49,
+        "end": 63
+      },
+      {
+        "file": "APPLICATION OF DIFFERENTIATION.pdf",
+        "start": 17,
+        "end": 56
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 28,
+    "day": 5,
+    "title": "Critical points and extrema",
+    "lab": "derivative",
+    "explain": "A critical number is in the domain where f′=0 or undefined. On a closed interval compare function values at interior critical points and endpoints. Continuous functions attain absolute extrema there.",
+    "worked": "f=x²−4x on [0,5], f′=2x−4=0 at 2; values 0,−4,5, so min −4 and max 5.",
+    "question": "Minimum of x²−6x on [0,5]",
+    "answer": "−9",
+    "hint": "Critical x=3; compare endpoints 0 and −5.",
+    "source": "Applications pp. 57–71",
+    "practice": [
+      {
+        "question": "Find the absolute maximum of x² on [−2,3].",
+        "answer": "9",
+        "hint": "Critical value at 0 is 0, endpoint values 4 and 9."
+      },
+      {
+        "question": "Find the critical x of x²+8x+1.",
+        "answer": "−4",
+        "hint": "2x+8=0 gives −4."
+      },
+      {
+        "question": "Find minimum of abs(x−2) on [0,5].",
+        "hint": "At corner x=2 derivative undefined; value zero. Endpoints give 2 and 3.",
+        "answer": "0"
+      }
+    ],
+    "guided": {
+      "question": "Find maximum value of x³−3x on [−2,2].",
+      "steps": "Derivative 3x²−3 vanishes at ±1. Values: f(−2)=−2, f(−1)=2, f(1)=−2, f(2)=2. Compare.",
+      "answer": "2"
+    },
+    "transfer": {
+      "question": "Find minimum of abs(x−2) on [0,5].",
+      "hint": "At corner x=2 derivative undefined; value zero. Endpoints give 2 and 3.",
+      "answer": "0"
+    },
+    "misconception": "Include endpoints and nondifferentiable points in domain.",
+    "readingLinks": [
+      {
+        "file": "APPLICATION OF DIFFERENTIATION.pdf",
+        "start": 57,
+        "end": 71
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 29,
+    "day": 5,
+    "title": "Increasing, decreasing and optimization",
+    "lab": "derivative",
+    "explain": "Positive derivative means increasing, negative means decreasing on an interval. Sign change + to − gives local maximum, − to + local minimum. Optimization: define objective, constraints, domain, candidates, compare.",
+    "worked": "Rectangle perimeter 20: width=10−x, area=x(10−x); derivative 10−2x=0 at 5; largest area 25.",
+    "question": "Maximum area for rectangle perimeter 24",
+    "answer": "36",
+    "hint": "Sides 6 and 6 maximize area.",
+    "source": "Applications pp. 72–86; optimization supplement",
+    "practice": [
+      {
+        "question": "A rectangle has perimeter 40. What width maximizes area?",
+        "answer": "10",
+        "hint": "A=x(20−x); A′=20−2x=0 at x=10; maximum since A″=−2."
+      },
+      {
+        "question": "For f=x³−12x, find the positive critical x.",
+        "answer": "2",
+        "hint": "3x²−12=0 → x²=4 → positive root 2."
+      },
+      {
+        "question": "For f=x³−12x, give the x-coordinate of the local maximum.",
+        "hint": "f′=3(x−2)(x+2). Sign positive then negative at −2, so maximum there.",
+        "answer": "−2"
+      }
+    ],
+    "guided": {
+      "question": "A rectangle has perimeter 40. Find maximum area.",
+      "steps": "Let width x, length 20−x. Area 20x−x² on [0,20]. Derivative 20−2x=0 at 10. Endpoints zero; area 100.",
+      "answer": "100"
+    },
+    "transfer": {
+      "question": "For f=x³−12x, give the x-coordinate of the local maximum.",
+      "hint": "f′=3(x−2)(x+2). Sign positive then negative at −2, so maximum there.",
+      "answer": "−2"
+    },
+    "misconception": "A stationary point need not be a maximum or minimum.",
+    "readingLinks": [
+      {
+        "file": "APPLICATION OF DIFFERENTIATION.pdf",
+        "start": 72,
+        "end": 86
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 30,
+    "day": 5,
+    "title": "Concavity and complete curve sketching",
+    "lab": "derivative",
+    "explain": "f″ positive means concave up, negative concave down. Inflection requires concavity change. At a stationary point positive f″ gives local min, negative max; zero is inconclusive. Sketch domain, intercepts, symmetry, asymptotes, signs, extrema and concavity.",
+    "worked": "f=x³−3x: f′=3x²−3 zeros ±1; f″=6x changes sign at 0. Local max at −1, min at 1.",
+    "question": "Inflection x-coordinate of x³−6x²",
+    "answer": "2",
+    "hint": "f″=6x−12 changes sign at 2.",
+    "source": "Applications pp. 87–156",
+    "practice": [
+      {
+        "question": "Find f″(1) for f=x³−3x².",
+        "answer": "0",
+        "hint": "f′=3x²−6x; f″=6x−6; at 1 zero."
+      },
+      {
+        "question": "For f=x³−3x, find the local maximum y-value.",
+        "answer": "2",
+        "hint": "f′ zeros ±1; at −1, f″=−6<0, f(−1)=2."
+      },
+      {
+        "question": "For f=x⁴, is x=0 an inflection point? yes/no.",
+        "hint": "f″=12x² is positive on both sides; concavity does not change.",
+        "answer": "no"
+      }
+    ],
+    "guided": {
+      "question": "Find inflection x for f=x³−9x².",
+      "steps": "f′=3x²−18x; f″=6x−18; zero at 3. Sign changes from negative to positive.",
+      "answer": "3"
+    },
+    "transfer": {
+      "question": "For f=x⁴, is x=0 an inflection point? yes/no.",
+      "hint": "f″=12x² is positive on both sides; concavity does not change.",
+      "answer": "no"
+    },
+    "misconception": "f″=0 alone is not an inflection test.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 2 (1).pdf",
+        "start": 49,
+        "end": 63
+      },
+      {
+        "file": "APPLICATION OF DIFFERENTIATION.pdf",
+        "start": 87,
+        "end": 156
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 31,
+    "day": 6,
+    "title": "Antiderivatives and indefinite integrals",
+    "lab": "integral",
+    "explain": "An antiderivative F satisfies F′=f. ∫f(x)dx=F(x)+C, where C is arbitrary on an interval. Power rule ∫xⁿdx=xⁿ⁺¹/(n+1)+C for n≠−1.",
+    "worked": "∫(3x²+2)dx=x³+2x+C. Check by differentiating.",
+    "question": "Coefficient of x⁴ in ∫8x³ dx",
+    "answer": "2",
+    "hint": "8/4=2.",
+    "source": "Integration pp. 1–12",
+    "practice": [
+      {
+        "question": "Find the coefficient of x⁵ in ∫15x⁴dx.",
+        "answer": "3",
+        "hint": "Divide coefficient by new exponent: 15/5=3."
+      },
+      {
+        "question": "Find the coefficient of x² in ∫(6x+5)dx.",
+        "answer": "3",
+        "hint": "∫6x=3x²; ∫5=5x."
+      },
+      {
+        "question": "Find coefficient of x⁻² in ∫6x⁻³ dx.",
+        "hint": "Power rule: 6x⁻²/(−2)+C=−3x⁻²+C.",
+        "answer": "−3"
+      }
+    ],
+    "guided": {
+      "question": "Find coefficient of x⁵ in ∫15x⁴ dx.",
+      "steps": "Increase exponent to 5, divide coefficient by 5, add C. Result 3x⁵+C.",
+      "answer": "3"
+    },
+    "transfer": {
+      "question": "Find coefficient of x⁻² in ∫6x⁻³ dx.",
+      "hint": "Power rule: 6x⁻²/(−2)+C=−3x⁻²+C.",
+      "answer": "−3"
+    },
+    "misconception": "Power rule excludes exponent −1; use logarithm there.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 4 (2).pdf",
+        "start": 1,
+        "end": 12
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 32,
+    "day": 6,
+    "title": "Basic integration formulas and initial values",
+    "lab": "integral",
+    "explain": "Integrate sums and constant multiples term by term. ∫cos x=sin x+C; ∫sin x=−cos x+C; ∫eˣ=eˣ+C; ∫1/x=ln∣x∣+C. For initial values substitute known point to solve C.",
+    "worked": "y′=2x, y(1)=4 →y=x²+C →C=3.",
+    "question": "If y′=6x and y(2)=15, find C.",
+    "answer": "3",
+    "hint": "y=3x²+C; 15=12+C.",
+    "source": "Integration pp. 1–12",
+    "practice": [
+      {
+        "question": "Given y′=4x and y(1)=7, find C in y=2x²+C.",
+        "answer": "5",
+        "hint": "7=2+C."
+      },
+      {
+        "question": "Given y′=cos x and y(0)=3, find C in y=sin x+C.",
+        "answer": "3",
+        "hint": "sin 0=0, so C=3."
+      },
+      {
+        "question": "Given y′=3eˣ and y(0)=7, find C.",
+        "hint": "y=3eˣ+C. At zero 7=3+C.",
+        "answer": "4"
+      }
+    ],
+    "guided": {
+      "question": "Given y′=4x−1 and y(2)=9, find C.",
+      "steps": "Integrate to y=2x²−x+C. Substitute 9=8−2+C=6+C.",
+      "answer": "3"
+    },
+    "transfer": {
+      "question": "Given y′=3eˣ and y(0)=7, find C.",
+      "hint": "y=3eˣ+C. At zero 7=3+C.",
+      "answer": "4"
+    },
+    "misconception": "An initial value selects one antiderivative from the family.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 4 (2).pdf",
+        "start": 1,
+        "end": 12
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 33,
+    "day": 6,
+    "title": "Riemann sums and definite integrals",
+    "lab": "integral",
+    "explain": "Partition [a,b] into strips with width Δx=(b−a)/n; sum sample height×width and take the limit as n grows. Definite integrals are signed accumulation, not always geometric area.",
+    "worked": "For y=x on [0,2], right sum with n=2 uses width 1 and heights 1,2 →3; limit is 2.",
+    "question": "Right sum for y=x on [0,3] with 3 equal strips",
+    "answer": "6",
+    "hint": "Widths 1, heights 1,2,3.",
+    "source": "Integration pp. 13–14; Riemann supplement",
+    "practice": [
+      {
+        "question": "Compute right sum for f=x² on [0,2], N=2.",
+        "answer": "5",
+        "hint": "Width 1; heights 1 and 4; sum 5."
+      },
+      {
+        "question": "Compute left sum for f=x on [0,3], N=3.",
+        "answer": "3",
+        "hint": "Width 1; heights 0,1,2; sum 3."
+      },
+      {
+        "question": "Find left sum for x on [0,4] with 4 rectangles.",
+        "hint": "Width 1; left heights 0,1,2,3; sum 6.",
+        "answer": "6"
+      }
+    ],
+    "guided": {
+      "question": "Find right Riemann sum for x² on [0,2] with 4 rectangles.",
+      "steps": "Width 1/2. Right endpoints 1/2,1,3/2,2. Heights 1/4,1,9/4,4; sum 7.5 times 1/2.",
+      "answer": "15/4"
+    },
+    "transfer": {
+      "question": "Find left sum for x on [0,4] with 4 rectangles.",
+      "hint": "Width 1; left heights 0,1,2,3; sum 6.",
+      "answer": "6"
+    },
+    "misconception": "A finite Riemann sum is an approximation, not necessarily exact.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 4 (2).pdf",
+        "start": 13,
+        "end": 14
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 34,
+    "day": 6,
+    "title": "Fundamental theorem of calculus",
+    "lab": "integral",
+    "explain": "If f is continuous, derivative of ∫ from a to x f(t)dt is f(x); and ∫ from a to b f(x)dx=F(b)−F(a). With variable bound g(x), multiply by g′(x).",
+    "worked": "∫₀² x²dx=[x³/3]₀²=8/3.",
+    "question": "∫₁³ 2x dx",
+    "answer": "8",
+    "hint": "x² evaluated: 9−1=8.",
+    "source": "Integration pp. 15–31",
+    "practice": [
+      {
+        "question": "Evaluate ∫₀³ 3x² dx.",
+        "answer": "27",
+        "hint": "[x³]₀³=27."
+      },
+      {
+        "question": "Find derivative at x=2 of F(x)=∫₀ˣ t³dt.",
+        "answer": "8",
+        "hint": "FTC gives F′(x)=x³; at 2, 8."
+      },
+      {
+        "question": "If F(x)=∫₀^(x²) cos(t)dt, find F′(1) divided by cos(1).",
+        "hint": "FTC and chain rule: F′(x)=2x cos(x²). At 1 gives 2cos(1).",
+        "answer": "2"
+      }
+    ],
+    "guided": {
+      "question": "Evaluate ∫₁³ x² dx.",
+      "steps": "Antiderivative x³/3. Evaluate upper minus lower: 27/3−1/3.",
+      "answer": "26/3"
+    },
+    "transfer": {
+      "question": "If F(x)=∫₀^(x²) cos(t)dt, find F′(1) divided by cos(1).",
+      "hint": "FTC and chain rule: F′(x)=2x cos(x²). At 1 gives 2cos(1).",
+      "answer": "2"
+    },
+    "misconception": "For variable upper bound use its derivative too.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 4 (2).pdf",
+        "start": 15,
+        "end": 24
+      },
+      {
+        "file": "CHAPTER 4 (2).pdf",
+        "start": 28,
+        "end": 31
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 35,
+    "day": 6,
+    "title": "Properties and average value",
+    "lab": "integral",
+    "explain": "Definite integrals add over adjacent intervals, reverse sign when bounds swap, and obey linearity. Average value is integral divided by interval length. Net change equals integral of a rate.",
+    "worked": "Average of x² on [0,3] = (1/3)(27/3)=3.",
+    "question": "Average of 2x on [1,5]",
+    "answer": "6",
+    "hint": "Integral=25−1=24; length=4.",
+    "source": "Integration pp. 15–31",
+    "practice": [
+      {
+        "question": "Evaluate ∫₂⁰ x dx.",
+        "answer": "−2",
+        "hint": "[x²/2]₂⁰=0−2."
+      },
+      {
+        "question": "Find the average value of x² over [0,6].",
+        "answer": "12",
+        "hint": "Integral=6³/3=72; divide by 6."
+      },
+      {
+        "question": "Evaluate ∫₋₁¹ x³ dx.",
+        "hint": "Antiderivative x⁴/4 gives 1/4−1/4=0 (odd symmetry).",
+        "answer": "0"
+      }
+    ],
+    "guided": {
+      "question": "Find average value of x² on [1,3].",
+      "steps": "Integral (27−1)/3=26/3. Divide by interval length 2.",
+      "answer": "13/3"
+    },
+    "transfer": {
+      "question": "Evaluate ∫₋₁¹ x³ dx.",
+      "hint": "Antiderivative x⁴/4 gives 1/4−1/4=0 (odd symmetry).",
+      "answer": "0"
+    },
+    "misconception": "Signed integral zero does not imply zero geometric area.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 4 (2).pdf",
+        "start": 13,
+        "end": 27
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 36,
+    "day": 6,
+    "title": "Substitution in indefinite integrals",
+    "lab": "integral",
+    "explain": "Substitution reverses chain rule. Choose u=g(x); du=g′(x)dx. Rewrite all factors in u, integrate, substitute back and add C.",
+    "worked": "∫2x(x²+1)³dx; u=x²+1, du=2x dx; result (x²+1)⁴/4+C.",
+    "question": "Coefficient multiplying (x²+2)⁵ in ∫2x(x²+2)⁴dx",
+    "answer": "1/5",
+    "hint": "Integrate u⁴ to u⁵/5.",
+    "source": "Integration pp. 32–42",
+    "practice": [
+      {
+        "question": "Find coefficient of (x³+1)⁴ in ∫3x²(x³+1)³dx.",
+        "answer": "1/4",
+        "hint": "u=x³+1, du=3x²dx; integrate u³."
+      },
+      {
+        "question": "Find coefficient of sin(5x) in ∫cos(5x)dx.",
+        "answer": "1/5",
+        "hint": "With u=5x, dx=du/5."
+      },
+      {
+        "question": "Find coefficient of sin(5x) in ∫cos(5x)dx.",
+        "hint": "Let u=5x, dx=du/5. Result sin(5x)/5+C.",
+        "answer": "1/5"
+      }
+    ],
+    "guided": {
+      "question": "Find coefficient of (x³+2)⁴ in ∫3x²(x³+2)³ dx.",
+      "steps": "Let u=x³+2, du=3x²dx. Integral u³du=u⁴/4+C.",
+      "answer": "1/4"
+    },
+    "transfer": {
+      "question": "Find coefficient of sin(5x) in ∫cos(5x)dx.",
+      "hint": "Let u=5x, dx=du/5. Result sin(5x)/5+C.",
+      "answer": "1/5"
+    },
+    "misconception": "Do not leave unmatched x factors after substitution.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 4 (2).pdf",
+        "start": 32,
+        "end": 38
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 37,
+    "day": 7,
+    "title": "Definite substitution and logarithm as integral",
+    "lab": "integral",
+    "explain": "For definite substitution change both bounds to u values, integrate in u and do not add C. ln x=∫₁ˣ dt/t for x>0; ∫u′/u=ln∣u∣+C on valid intervals.",
+    "worked": "∫₀¹ 2x/(1+x²)dx = ∫₁² du/u = ln 2.",
+    "question": "∫₀² 2x dx by substitution",
+    "answer": "4",
+    "hint": "u=x²; bounds 0 to 4; integral 1 du=4.",
+    "source": "Integration pp. 32–48",
+    "practice": [
+      {
+        "question": "Evaluate ∫₀¹ 6x(1+x²)² dx.",
+        "answer": "7",
+        "hint": "u=1+x², du=2x dx; integral=3∫₁² u²du=[u³]₁²=7."
+      },
+      {
+        "question": "Evaluate ∫₁² 1/x dx. Enter ln(2).",
+        "answer": "ln(2)",
+        "hint": "[ln x]₁²=ln 2−ln 1=ln 2."
+      },
+      {
+        "question": "Evaluate ∫₁ᵉ dx/x.",
+        "hint": "Antiderivative ln x; ln e−ln1=1.",
+        "answer": "1"
+      }
+    ],
+    "guided": {
+      "question": "Evaluate ∫₀¹ 6x(1+x²)² dx.",
+      "steps": "u=1+x², du=2x dx; bounds 1 and 2. Integral 3u²du=[u³]₁²=8−1.",
+      "answer": "7"
+    },
+    "transfer": {
+      "question": "Evaluate ∫₁ᵉ dx/x.",
+      "hint": "Antiderivative ln x; ln e−ln1=1.",
+      "answer": "1"
+    },
+    "misconception": "With changed bounds use u throughout; do not add C to definite result.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 4 (2).pdf",
+        "start": 39,
+        "end": 48
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 38,
+    "day": 7,
+    "title": "Area between curves: vertical slices",
+    "lab": "area",
+    "explain": "Find intersections, decide top and bottom, then integrate top−bottom with respect to x. Split whenever ordering switches. Area is nonnegative.",
+    "worked": "Between y=x and y=x² on [0,1], A=∫₀¹(x−x²)dx=1/2−1/3=1/6.",
+    "question": "Area between y=2x and y=x on [0,2]",
+    "answer": "2",
+    "hint": "∫₀² x dx=2.",
+    "source": "Area pp. 1–20",
+    "practice": [
+      {
+        "question": "Find area between y=4 and y=x² on [0,2].",
+        "answer": "16/3",
+        "hint": "∫₀² (4−x²)dx=8−8/3=16/3."
+      },
+      {
+        "question": "Find area between y=x and y=0 on [0,3].",
+        "answer": "9/2",
+        "hint": "Integral ∫₀³ x dx=9/2."
+      },
+      {
+        "question": "Area between y=x and y=0 for −1≤x≤1.",
+        "hint": "Split at zero; two triangles each area 1/2, total 1.",
+        "answer": "1"
+      }
+    ],
+    "guided": {
+      "question": "Area between y=4 and y=x² for −2≤x≤2.",
+      "steps": "Top minus bottom: 4−x². Integral [4x−x³/3]₋₂²=32/3.",
+      "answer": "32/3"
+    },
+    "transfer": {
+      "question": "Area between y=x and y=0 for −1≤x≤1.",
+      "hint": "Split at zero; two triangles each area 1/2, total 1.",
+      "answer": "1"
+    },
+    "misconception": "If curves cross, split rather than allowing signed areas to cancel.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 5 (3).pdf",
+        "start": 1,
+        "end": 8
+      },
+      {
+        "file": "CHAPTER 5 (3).pdf",
+        "start": 13,
+        "end": 20
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 39,
+    "day": 7,
+    "title": "Horizontal slices and multiple boundaries",
+    "lab": "area",
+    "explain": "When using y as variable, area is ∫(right−left)dy. Find y limits, solve x as functions of y, split at boundary changes. Pick the simpler orientation.",
+    "worked": "Between x=y² and x=2y for 0≤y≤2, area=[y²−y³/3]₀²=4/3.",
+    "question": "Area between x=3 and x=1 for 0≤y≤4",
+    "answer": "8",
+    "hint": "Width 2 times height 4.",
+    "source": "Area pp. 1–20",
+    "practice": [
+      {
+        "question": "Find area between x=y and x=y² for y from 0 to 1.",
+        "answer": "1/6",
+        "hint": "Right boundary y, left boundary y²; integrate y−y²."
+      },
+      {
+        "question": "Find area between x=2y and x=0 for y from 0 to 3.",
+        "answer": "9",
+        "hint": "∫₀³ 2y dy=[y²]₀³=9."
+      },
+      {
+        "question": "Area between x=y and x=y² for 0≤y≤1.",
+        "hint": "Right y, left y²; integral y²/2−y³/3 from 0 to 1.",
+        "answer": "1/6"
+      }
+    ],
+    "guided": {
+      "question": "Area between x=y² and x=4 for −2≤y≤2.",
+      "steps": "Right minus left 4−y². Integrate [4y−y³/3]₋₂².",
+      "answer": "32/3"
+    },
+    "transfer": {
+      "question": "Area between x=y and x=y² for 0≤y≤1.",
+      "hint": "Right y, left y²; integral y²/2−y³/3 from 0 to 1.",
+      "answer": "1/6"
+    },
+    "misconception": "Horizontal slices use right minus left, with dy.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 5 (3).pdf",
+        "start": 9,
+        "end": 20
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 40,
+    "day": 7,
+    "title": "Integration strategy and inverse forms",
+    "lab": "integral",
+    "explain": "Simplify before choosing technique. Recognize ∫1/(1+x²)=arctan x+C and ∫1/√(1−x²)=arcsin x+C. Complete squares and rescale to standard forms.",
+    "worked": "∫ dx/(4+x²)=(1/2)arctan(x/2)+C via u=x/2.",
+    "question": "Coefficient of arctan(x/3) in ∫dx/(9+x²)",
+    "answer": "1/3",
+    "hint": "u=x/3, dx=3du, denominator=9(1+u²).",
+    "source": "Techniques pp. 1–3",
+    "practice": [
+      {
+        "question": "Find coefficient of arctan(x/4) in ∫dx/(16+x²).",
+        "answer": "1/4",
+        "hint": "Let u=x/4; dx=4du and denominator=16(1+u²)."
+      },
+      {
+        "question": "Find coefficient of arcsin(x/3) in ∫dx/√(9−x²).",
+        "answer": "1",
+        "hint": "u=x/3 cancels the scale from dx and root."
+      },
+      {
+        "question": "Find coefficient of arcsin((x−2)/3) in ∫dx/√(9−(x−2)²).",
+        "hint": "u=(x−2)/3; dx=3du and denominator 3√(1−u²). Factors cancel.",
+        "answer": "1"
+      }
+    ],
+    "guided": {
+      "question": "Find coefficient of arctan(x/4) in ∫dx/(x²+16).",
+      "steps": "Set u=x/4, dx=4du. Denominator 16(1+u²). Integral (1/4)arctan u+C.",
+      "answer": "1/4"
+    },
+    "transfer": {
+      "question": "Find coefficient of arcsin((x−2)/3) in ∫dx/√(9−(x−2)²).",
+      "hint": "u=(x−2)/3; dx=3du and denominator 3√(1−u²). Factors cancel.",
+      "answer": "1"
+    },
+    "misconception": "Complete the square before recognizing inverse-trig forms.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 4 (2).pdf",
+        "start": 43,
+        "end": 48
+      },
+      {
+        "file": "CHAPTER 6 (2).pdf",
+        "start": 1,
+        "end": 3
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 41,
+    "day": 7,
+    "title": "Integration by parts",
+    "lab": "integral",
+    "explain": "Product rule rearranges to ∫u dv=uv−∫v du. Choose u that simplifies when differentiated and dv easy to integrate.",
+    "worked": "∫xeˣdx: u=x, dv=eˣdx, du=dx, v=eˣ; result xeˣ−eˣ+C.",
+    "question": "∫₀¹ x dx using parts or direct rule",
+    "answer": "1/2",
+    "hint": "Direct power rule gives [x²/2]₀¹.",
+    "source": "Techniques pp. 4–16",
+    "practice": [
+      {
+        "question": "Find constant coefficient in (Ax+B)e^x+C = ∫xe^x dx.",
+        "answer": "−1",
+        "hint": "Parts gives xe^x−e^x+C, so B=−1."
+      },
+      {
+        "question": "Find coefficient of x in ∫ln x dx = x ln x + Bx+C.",
+        "answer": "−1",
+        "hint": "Parts u=ln x, dv=dx; subtract ∫1dx=x."
+      },
+      {
+        "question": "Evaluate ∫₀¹ xeˣ dx.",
+        "hint": "Parts gives (x−1)eˣ; at 1 zero, at 0 −1; difference 1.",
+        "answer": "1"
+      }
+    ],
+    "guided": {
+      "question": "Find coefficient of x in polynomial multiplying eˣ for ∫(2x+1)eˣdx.",
+      "steps": "u=2x+1, dv=eˣdx. uv−∫vdu=(2x+1)eˣ−2eˣ=(2x−1)eˣ+C.",
+      "answer": "2"
+    },
+    "transfer": {
+      "question": "Evaluate ∫₀¹ xeˣ dx.",
+      "hint": "Parts gives (x−1)eˣ; at 1 zero, at 0 −1; difference 1.",
+      "answer": "1"
+    },
+    "misconception": "Integration by parts has a subtraction sign.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 6 (2).pdf",
+        "start": 4,
+        "end": 16
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 42,
+    "day": 7,
+    "title": "Repeated and definite integration by parts",
+    "lab": "integral",
+    "explain": "Repeat parts when a polynomial factor loses degree; for cyclic integrals isolate the original integral algebraically. For definite parts evaluate uv at bounds and subtract the new definite integral.",
+    "worked": "∫x²eˣdx=x²eˣ−2∫xeˣdx=eˣ(x²−2x+2)+C.",
+    "question": "Coefficient of x in the polynomial multiplying eˣ in that result",
+    "answer": "−2",
+    "hint": "Expand x²−2x+2.",
+    "source": "Techniques pp. 4–16",
+    "practice": [
+      {
+        "question": "Evaluate ∫₀¹ xe^x dx.",
+        "answer": "1",
+        "hint": "[(x−1)e^x]₀¹=0−(−1)=1."
+      },
+      {
+        "question": "Find constant term in P(x) for ∫x²e^x dx=e^x P(x)+C.",
+        "answer": "2",
+        "hint": "Twice applying parts gives P=x²−2x+2."
+      },
+      {
+        "question": "Find coefficient of cos x in ∫x sin x dx when written as A x cos x+sin x+C (give A).",
+        "hint": "u=x, dv=sin xdx; v=−cos x. Result −x cos x+sin x+C.",
+        "answer": "−1"
+      }
+    ],
+    "guided": {
+      "question": "Find constant term of polynomial multiplying eˣ in ∫x²eˣdx.",
+      "steps": "First parts gives x²eˣ−2∫xeˣ. Second gives ∫xeˣ=(x−1)eˣ. Combine to eˣ(x²−2x+2)+C.",
+      "answer": "2"
+    },
+    "transfer": {
+      "question": "Find coefficient of cos x in ∫x sin x dx when written as A x cos x+sin x+C (give A).",
+      "hint": "u=x, dv=sin xdx; v=−cos x. Result −x cos x+sin x+C.",
+      "answer": "−1"
+    },
+    "misconception": "In cyclic integration, collect the original integral on one side.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 6 (2).pdf",
+        "start": 4,
+        "end": 16
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 43,
+    "day": 8,
+    "title": "Trigonometric powers",
+    "lab": "integral",
+    "explain": "For sinᵐx cosⁿx, save one factor when an exponent is odd; convert even powers with sin²+cos²=1. When both even use half-angle identities. For tan/sec use sec²=1+tan².",
+    "worked": "∫sin³x dx=∫sin x(1−cos²x)dx=−cos x+cos³x/3+C.",
+    "question": "∫₀^π sin x dx",
+    "answer": "2",
+    "hint": "[−cos x] from 0 to π =1−(−1).",
+    "source": "Techniques pp. 17–29",
+    "practice": [
+      {
+        "question": "Evaluate ∫₀^(π/2) sin x cos x dx.",
+        "answer": "1/2",
+        "hint": "u=sin x; bounds 0,1; ∫u du=1/2."
+      },
+      {
+        "question": "Find coefficient of sin³x in ∫sin²x cos x dx.",
+        "answer": "1/3",
+        "hint": "u=sin x, du=cos x dx; ∫u²du=u³/3."
+      },
+      {
+        "question": "Find coefficient of x in ∫sin²x dx.",
+        "hint": "Use sin²x=(1−cos2x)/2. Integral x/2−sin2x/4+C.",
+        "answer": "1/2"
+      }
+    ],
+    "guided": {
+      "question": "Find coefficient of cos³x in ∫sin³x dx.",
+      "steps": "Write sin³=sin x(1−cos²x). u=cos x, du=−sin xdx. Integral −u+u³/3+C.",
+      "answer": "1/3"
+    },
+    "transfer": {
+      "question": "Find coefficient of x in ∫sin²x dx.",
+      "hint": "Use sin²x=(1−cos2x)/2. Integral x/2−sin2x/4+C.",
+      "answer": "1/2"
+    },
+    "misconception": "When both sine and cosine powers are even, use half-angle identities.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 6 (2).pdf",
+        "start": 17,
+        "end": 29
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 44,
+    "day": 8,
+    "title": "Trigonometric substitution",
+    "lab": "integral",
+    "explain": "For √(a²−x²) use x=a sin θ; for √(a²+x²), x=a tan θ; for √(x²−a²), x=a sec θ with suitable domain and signs. Replace dx too, then back-substitute or change bounds.",
+    "worked": "∫dx/√(4−x²), x=2sin θ, dx=2cos θ dθ; integral θ+C=arcsin(x/2)+C.",
+    "question": "Coefficient of arcsin(x/5) in ∫dx/√(25−x²)",
+    "answer": "1",
+    "hint": "The factors 5cos θ cancel on the principal interval.",
+    "source": "Techniques pp. 30–42",
+    "practice": [
+      {
+        "question": "Choose substitution for √(9+x²): x=3 sin θ or x=3 tan θ? Enter tan.",
+        "answer": "tan",
+        "hint": "1+tan²θ=sec²θ removes the radical."
+      },
+      {
+        "question": "Choose substitution for √(x²−16) on x>4: sin, tan or sec? Enter sec.",
+        "answer": "sec",
+        "hint": "x=4sec θ gives √(16tan²θ)=4tan θ on chosen positive range."
+      },
+      {
+        "question": "Find coefficient of arcsin(x/7) in ∫dx/√(49−x²).",
+        "hint": "x=7sin θ; dx=7cos θdθ; denominator 7cos θ on principal interval. Integral θ+C.",
+        "answer": "1"
+      }
+    ],
+    "guided": {
+      "question": "For x=3tan θ, express √(9+x²) as k sec θ on −π/2<θ<π/2; give k.",
+      "steps": "Substitute: √(9+9tan²θ)=3√(sec²θ)=3sec θ since sec positive.",
+      "answer": "3"
+    },
+    "transfer": {
+      "question": "Find coefficient of arcsin(x/7) in ∫dx/√(49−x²).",
+      "hint": "x=7sin θ; dx=7cos θdθ; denominator 7cos θ on principal interval. Integral θ+C.",
+      "answer": "1"
+    },
+    "misconception": "The square root of a square is absolute value; choose the angle interval carefully.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 6 (2).pdf",
+        "start": 30,
+        "end": 42
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 45,
+    "day": 8,
+    "title": "Partial fractions: distinct linear factors",
+    "lab": "integral",
+    "explain": "For a proper rational function factor denominator; write A/(x−a)+B/(x−b), multiply by denominator and solve coefficients. If improper, divide first.",
+    "worked": "1/[x(x+1)]=1/x−1/(x+1), so integral ln∣x∣−ln∣x+1∣+C.",
+    "question": "A in 1/[x(x+2)]=A/x+B/(x+2)",
+    "answer": "1/2",
+    "hint": "Set x=0 in 1=A(x+2)+Bx.",
+    "source": "Techniques pp. 43–54",
+    "practice": [
+      {
+        "question": "In 1/[x(x+3)]=A/x+B/(x+3), find A.",
+        "answer": "1/3",
+        "hint": "Set x=0 in 1=A(x+3)+Bx."
+      },
+      {
+        "question": "For the same decomposition find B.",
+        "answer": "−1/3",
+        "hint": "Set x=−3: 1=−3B."
+      },
+      {
+        "question": "Find B in 2/[x(x+2)]=A/x+B/(x+2).",
+        "hint": "Multiply through: 2=A(x+2)+Bx. Set x=−2: 2=−2B.",
+        "answer": "−1"
+      }
+    ],
+    "guided": {
+      "question": "Find A in 3/[x(x+3)]=A/x+B/(x+3).",
+      "steps": "Multiply by x(x+3): 3=A(x+3)+Bx. Set x=0; 3=3A.",
+      "answer": "1"
+    },
+    "transfer": {
+      "question": "Find B in 2/[x(x+2)]=A/x+B/(x+2).",
+      "hint": "Multiply through: 2=A(x+2)+Bx. Set x=−2: 2=−2B.",
+      "answer": "−1"
+    },
+    "misconception": "If numerator degree is too high, do polynomial division first.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 4 (2).pdf",
+        "start": 43,
+        "end": 48
+      },
+      {
+        "file": "CHAPTER 6 (2).pdf",
+        "start": 43,
+        "end": 45
+      },
+      {
+        "file": "CHAPTER 6 (2).pdf",
+        "start": 51,
+        "end": 54
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 46,
+    "day": 8,
+    "title": "Repeated factors and irreducible quadratics",
+    "lab": "integral",
+    "explain": "Use a term for every repeated power and linear numerator for each irreducible quadratic power. Solve coefficients; integrate using log, power and arctan after completing squares.",
+    "worked": "1/[x²(x+1)]=−1/x+1/x²+1/(x+1); integral −ln∣x∣−1/x+ln∣x+1∣+C.",
+    "question": "Coefficient of arctan x in ∫ 3/(x²+1) dx",
+    "answer": "3",
+    "hint": "Standard inverse tangent integral.",
+    "source": "Techniques pp. 43–54",
+    "practice": [
+      {
+        "question": "In 1/[x²(x+2)]=A/x+B/x²+C/(x+2), find B.",
+        "answer": "1/2",
+        "hint": "Multiply by x²(x+2), then set x=0: 1=2B."
+      },
+      {
+        "question": "For ∫(2x+3)/(x²+1)dx, coefficient of ln(x²+1)?",
+        "answer": "1",
+        "hint": "The term 2x is derivative of x²+1; coefficient 1."
+      },
+      {
+        "question": "Find coefficient of arctan(x/2) in ∫dx/(x²+4).",
+        "hint": "Scale x=2u; integral (1/2)arctan u+C.",
+        "answer": "1/2"
+      }
+    ],
+    "guided": {
+      "question": "Find B in 1/[x²(x+2)]=A/x+B/x²+C/(x+2).",
+      "steps": "Multiply by x²(x+2): 1=Ax(x+2)+B(x+2)+Cx². At zero 1=2B.",
+      "answer": "1/2"
+    },
+    "transfer": {
+      "question": "Find coefficient of arctan(x/2) in ∫dx/(x²+4).",
+      "hint": "Scale x=2u; integral (1/2)arctan u+C.",
+      "answer": "1/2"
+    },
+    "misconception": "Repeated factors require every power; quadratic numerators must be linear.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 6 (2).pdf",
+        "start": 46,
+        "end": 54
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 47,
+    "day": 8,
+    "title": "Improper integrals: infinite bounds",
+    "lab": "integral",
+    "explain": "Replace infinite endpoint by finite variable and take limit. Converges only if finite. Split two infinite endpoints separately. ∫₁∞ x⁻ᵖdx converges iff p>1.",
+    "worked": "∫₁∞ 1/x² dx=lim b→∞ (1−1/b)=1.",
+    "question": "∫₁∞ 1/x³ dx",
+    "answer": "1/2",
+    "hint": "[−1/(2x²)] from 1 to b, then limit.",
+    "source": "Techniques pp. 55–65",
+    "practice": [
+      {
+        "question": "Does ∫₁∞ 1/x dx converge or diverge? Enter diverge/converge.",
+        "answer": "diverge",
+        "hint": "Antiderivative ln x grows unboundedly."
+      },
+      {
+        "question": "Evaluate ∫₀∞ e^(−x) dx.",
+        "answer": "1",
+        "hint": "lim b→∞ [−e^(−x)]₀ᵇ=1."
+      },
+      {
+        "question": "Does ∫₁∞ dx/x converge? yes/no.",
+        "hint": "ln b−ln1 grows without bound as b→∞.",
+        "answer": "no"
+      }
+    ],
+    "guided": {
+      "question": "Evaluate ∫₁∞ 4/x³ dx.",
+      "steps": "Replace ∞ by b. Antiderivative −2/x²; result 2−2/b², limit 2.",
+      "answer": "2"
+    },
+    "transfer": {
+      "question": "Does ∫₁∞ dx/x converge? yes/no.",
+      "hint": "ln b−ln1 grows without bound as b→∞.",
+      "answer": "no"
+    },
+    "misconception": "Infinity is a limiting operation, not a value to substitute.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 6 (2).pdf",
+        "start": 55,
+        "end": 65
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 48,
+    "day": 8,
+    "title": "Improper integrals: singularities and comparison",
+    "lab": "integral",
+    "explain": "At an unbounded endpoint take a one-sided limit; split at every interior singularity and require each part finite. ∫₀¹ x⁻ᵖdx converges iff p<1. For nonnegative functions compare against known integrals.",
+    "worked": "∫₀¹ 1/√x dx=lim a→0+ (2−2√a)=2.",
+    "question": "∫₀¹ x⁻¹/³ dx",
+    "answer": "3/2",
+    "hint": "Antiderivative (3/2)x²/³; lower limit 0.",
+    "source": "Techniques pp. 55–65",
+    "practice": [
+      {
+        "question": "Does ∫₀¹ 1/x² dx converge or diverge?",
+        "answer": "diverge",
+        "hint": "lim a→0+ (1/a−1)=∞."
+      },
+      {
+        "question": "Evaluate ∫₀⁴ 1/√x dx.",
+        "answer": "4",
+        "hint": "lim a→0+ (2√4−2√a)=4."
+      },
+      {
+        "question": "Does ∫₋₁¹ dx/x converge as an improper integral? yes/no.",
+        "hint": "Split at 0; right part diverges to +∞ and left to −∞. They cannot cancel.",
+        "answer": "no"
+      }
+    ],
+    "guided": {
+      "question": "Evaluate ∫₀¹ 3/√x dx.",
+      "steps": "Replace zero by a>0. Antiderivative 6√x. Limit 6−6√a=6.",
+      "answer": "6"
+    },
+    "transfer": {
+      "question": "Does ∫₋₁¹ dx/x converge as an improper integral? yes/no.",
+      "hint": "Split at 0; right part diverges to +∞ and left to −∞. They cannot cancel.",
+      "answer": "no"
+    },
+    "misconception": "Each side of an interior singularity must converge independently.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 6 (2).pdf",
+        "start": 55,
+        "end": 65
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 49,
+    "day": 9,
+    "title": "Sequences and limits",
+    "lab": "series",
+    "explain": "A sequence aₙ assigns a number to integer n. It converges if terms approach a finite L, diverges otherwise. Use limit laws or continuous extension where justified.",
+    "worked": "aₙ=(3n+1)/(n+2)→3 after dividing by n.",
+    "question": "lim n→∞ (5n−2)/(2n+1)",
+    "answer": "5/2",
+    "hint": "Divide by n.",
+    "source": "Series pp. 1–14",
+    "practice": [
+      {
+        "question": "Evaluate lim n→∞ 2/(n+1).",
+        "answer": "0",
+        "hint": "Denominator grows without bound while numerator remains fixed."
+      },
+      {
+        "question": "Does a_n=(−1)^n converge or diverge?",
+        "answer": "diverge",
+        "hint": "Terms alternate −1 and +1 forever, so no common limit."
+      },
+      {
+        "question": "Does sequence (−1)ⁿ converge? yes/no.",
+        "hint": "Even subsequence equals 1, odd equals −1; no single limit.",
+        "answer": "no"
+      }
+    ],
+    "guided": {
+      "question": "Find limit of (7n²−1)/(2n²+n).",
+      "steps": "Divide numerator and denominator by n². Inverse powers tend to zero; ratio 7/2.",
+      "answer": "7/2"
+    },
+    "transfer": {
+      "question": "Does sequence (−1)ⁿ converge? yes/no.",
+      "hint": "Even subsequence equals 1, odd equals −1; no single limit.",
+      "answer": "no"
+    },
+    "misconception": "A sequence is a list of terms; a series is a sum of them.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 7 (3).pdf",
+        "start": 1,
+        "end": 5
+      },
+      {
+        "file": "CHAPTER 7 (3).pdf",
+        "start": 9,
+        "end": 14
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 50,
+    "day": 9,
+    "title": "Monotonicity and boundedness",
+    "lab": "series",
+    "explain": "Increasing means aₙ₊₁≥aₙ; decreasing reverses inequality. Bounded monotone sequences converge. Bounded alone is insufficient: (−1)ⁿ oscillates.",
+    "worked": "aₙ=1−1/n increases and is bounded above by 1, hence converges to 1.",
+    "question": "Limit of n/(n+1)",
+    "answer": "1",
+    "hint": "Divide by n.",
+    "source": "Series pp. 1–14",
+    "practice": [
+      {
+        "question": "Is a_n=1/n increasing or decreasing for n≥1?",
+        "answer": "decreasing",
+        "hint": "1/(n+1)<1/n."
+      },
+      {
+        "question": "For a_n=2−1/n, give its least upper bound.",
+        "answer": "2",
+        "hint": "All terms below 2 approach 2 monotonically."
+      },
+      {
+        "question": "Is bounded sequence sin(nπ/2) necessarily convergent? yes/no.",
+        "hint": "Its terms repeat 1,0,−1,0; it has distinct subsequential limits.",
+        "answer": "no"
+      }
+    ],
+    "guided": {
+      "question": "Find limit of increasing bounded aₙ=2−1/n.",
+      "steps": "1/n tends to zero; terms increase toward 2 from below.",
+      "answer": "2"
+    },
+    "transfer": {
+      "question": "Is bounded sequence sin(nπ/2) necessarily convergent? yes/no.",
+      "hint": "Its terms repeat 1,0,−1,0; it has distinct subsequential limits.",
+      "answer": "no"
+    },
+    "misconception": "Boundedness alone does not imply convergence.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 7 (3).pdf",
+        "start": 6,
+        "end": 14
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 51,
+    "day": 9,
+    "title": "Infinite series and partial sums",
+    "lab": "series",
+    "explain": "A series Σaₙ is the limit of partial sums S_N. Convergence requires aₙ→0 but that alone is not sufficient. Telescoping cancels intermediate terms.",
+    "worked": "Σ from n=1∞ 1/[n(n+1)] = Σ(1/n−1/(n+1)); S_N=1−1/(N+1)→1.",
+    "question": "Sum from n=1∞ of 2/[n(n+1)]",
+    "answer": "2",
+    "hint": "Multiply the telescoping sum 1 by 2.",
+    "source": "Series pp. 15–29; integral test supplement",
+    "practice": [
+      {
+        "question": "Compute S₃ for a_n=1/n.",
+        "answer": "11/6",
+        "hint": "1+1/2+1/3=6/6+3/6+2/6."
+      },
+      {
+        "question": "Does Σ from n=1 to ∞ of n/(n+1) converge or diverge?",
+        "answer": "diverge",
+        "hint": "Term limit is 1, not zero; nth-term test."
+      },
+      {
+        "question": "Does Σₙ₌₁∞ n/(n+1) converge? yes/no.",
+        "hint": "Its terms approach 1 rather than 0; nth-term divergence test.",
+        "answer": "no"
+      }
+    ],
+    "guided": {
+      "question": "Sum Σₙ₌₁∞ 3/[n(n+1)].",
+      "steps": "Decompose as 3(1/n−1/(n+1)). Partial sum 3(1−1/(N+1)); limit 3.",
+      "answer": "3"
+    },
+    "transfer": {
+      "question": "Does Σₙ₌₁∞ n/(n+1) converge? yes/no.",
+      "hint": "Its terms approach 1 rather than 0; nth-term divergence test.",
+      "answer": "no"
+    },
+    "misconception": "Terms going to zero are necessary, not sufficient, for convergence.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 7 (3).pdf",
+        "start": 15,
+        "end": 20
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 52,
+    "day": 9,
+    "title": "Geometric, harmonic and p-series",
+    "lab": "series",
+    "explain": "Geometric Σ arⁿ from n=0 converges for ∣r∣<1 to a/(1−r). Harmonic Σ1/n diverges. p-series Σ1/nᵖ converges iff p>1; integral test requires positive, continuous, eventually decreasing function.",
+    "worked": "1+1/2+1/4+…=1/(1−1/2)=2.",
+    "question": "Sum 3+1.5+0.75+…",
+    "answer": "6",
+    "hint": "3/(1−1/2)=6.",
+    "source": "Series pp. 15–29; integral test supplement",
+    "practice": [
+      {
+        "question": "Sum geometric series 4+1+1/4+… .",
+        "answer": "16/3",
+        "hint": "First term 4, ratio 1/4; 4/(3/4)=16/3."
+      },
+      {
+        "question": "Does Σ1/n^(3/4) converge or diverge?",
+        "answer": "diverge",
+        "hint": "p=3/4≤1; p-series diverges."
+      },
+      {
+        "question": "Does Σ 1/n^(3/2) converge? yes/no.",
+        "hint": "p-series with p=1.5>1, so converges.",
+        "answer": "yes"
+      }
+    ],
+    "guided": {
+      "question": "Sum 8+4+2+1+… .",
+      "steps": "First term 8, ratio 1/2. Absolute ratio below 1, sum 8/(1−1/2).",
+      "answer": "16"
+    },
+    "transfer": {
+      "question": "Does Σ 1/n^(3/2) converge? yes/no.",
+      "hint": "p-series with p=1.5>1, so converges.",
+      "answer": "yes"
+    },
+    "misconception": "Do not use geometric sum formula when abs(r)≥1.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 7 (3).pdf",
+        "start": 16,
+        "end": 21
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 53,
+    "day": 9,
+    "title": "Direct and limit comparison tests",
+    "lab": "series",
+    "explain": "For nonnegative terms, convergence of larger series implies smaller converges; divergence of smaller implies larger diverges. If aₙ/bₙ→L with 0<L<∞, both share behavior.",
+    "worked": "aₙ=1/(n²+1), bₙ=1/n²; ratio n²/(n²+1)→1, so converges.",
+    "question": "Does Σ1/(n²+3) converge or diverge?",
+    "answer": "converge",
+    "hint": "It is bounded above by 1/n².",
+    "source": "Series pp. 21–29",
+    "practice": [
+      {
+        "question": "Does Σ1/(n²+5n) converge or diverge?",
+        "answer": "converge",
+        "hint": "Compare with 1/n²; positive terms no larger than convergent p-series."
+      },
+      {
+        "question": "Find limit ratio of a_n=3/(n²+1) to b_n=1/n².",
+        "answer": "3",
+        "hint": "Ratio=3n²/(n²+1)→3."
+      },
+      {
+        "question": "Does Σ (2n+1)/(n²+1) converge? yes/no.",
+        "hint": "Compare with 1/n. Ratio n(2n+1)/(n²+1)→2, positive finite. Harmonic diverges.",
+        "answer": "no"
+      }
+    ],
+    "guided": {
+      "question": "Does Σ 1/(n²+4n) converge? yes/no.",
+      "steps": "For n≥1, 0<1/(n²+4n)≤1/n². Larger p-series converges.",
+      "answer": "yes"
+    },
+    "transfer": {
+      "question": "Does Σ (2n+1)/(n²+1) converge? yes/no.",
+      "hint": "Compare with 1/n. Ratio n(2n+1)/(n²+1)→2, positive finite. Harmonic diverges.",
+      "answer": "no"
+    },
+    "misconception": "Comparison direction is essential.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 7 (3).pdf",
+        "start": 22,
+        "end": 29
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 54,
+    "day": 9,
+    "title": "Alternating series and error bound",
+    "lab": "series",
+    "explain": "An alternating series Σ(−1)ⁿbₙ converges if bₙ≥0 decreases eventually and tends to zero. Error after N terms is at most bₙ₊₁. Test absolute convergence separately.",
+    "worked": "1−1/2+1/3−… converges conditionally; error after 10 terms ≤1/11.",
+    "question": "Error bound after 19 terms of alternating harmonic series",
+    "answer": "1/20",
+    "hint": "The next magnitude is 1/20.",
+    "source": "Series pp. 30–end",
+    "practice": [
+      {
+        "question": "For alternating harmonic series, bound error after 99 terms.",
+        "answer": "1/100",
+        "hint": "Next term magnitude=1/100."
+      },
+      {
+        "question": "Does Σ(−1)^n/n² converge absolutely or conditionally? Enter absolutely/conditionally.",
+        "answer": "absolutely",
+        "hint": "The series of absolute values is p-series p=2."
+      },
+      {
+        "question": "Does Σ (−1)ⁿ/n² converge absolutely? yes/no.",
+        "hint": "Absolute series is p-series p=2, convergent.",
+        "answer": "yes"
+      }
+    ],
+    "guided": {
+      "question": "What is an error bound after 24 terms of alternating harmonic series?",
+      "steps": "Term magnitudes 1/n decrease to zero. Alternating remainder magnitude ≤ next term 1/25.",
+      "answer": "1/25"
+    },
+    "transfer": {
+      "question": "Does Σ (−1)ⁿ/n² converge absolutely? yes/no.",
+      "hint": "Absolute series is p-series p=2, convergent.",
+      "answer": "yes"
+    },
+    "misconception": "Alternating signs alone do not ensure convergence.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 7 (3).pdf",
+        "start": 30,
+        "end": 35
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 55,
+    "day": 10,
+    "title": "Absolute convergence, ratio and root tests",
+    "lab": "series",
+    "explain": "Absolute convergence means Σ∣aₙ∣ converges and implies convergence. Conditional means series converges but absolute series diverges. Ratio L=lim∣aₙ₊₁/aₙ∣; root L=lim (∣aₙ∣^(1/n)): L<1 converges absolutely, L>1 diverges, L=1 inconclusive.",
+    "worked": "For aₙ=3ⁿ/n!, ratio=3/(n+1)→0 so absolutely convergent.",
+    "question": "Root-test limit for aₙ=(2/3)ⁿ",
+    "answer": "2/3",
+    "hint": "nth root is 2/3.",
+    "source": "Series pp. 34–54 (root test pp. 41–43)",
+    "practice": [
+      {
+        "question": "Find ratio-test limit for a_n=4^n/n!.",
+        "answer": "0",
+        "hint": "|a_(n+1)/a_n|=4/(n+1)→0."
+      },
+      {
+        "question": "Find root-test limit for a_n=(5/4)^n.",
+        "answer": "5/4",
+        "hint": "Nth root is constant 5/4>1, so diverges."
+      },
+      {
+        "question": "Compute root-test limit for aₙ=(n/(2n+1))ⁿ.",
+        "hint": "Nth root is n/(2n+1); limit 1/2, absolute convergence.",
+        "answer": "1/2"
+      }
+    ],
+    "guided": {
+      "question": "Compute ratio-test limit for aₙ=5ⁿ/n!.",
+      "steps": "aₙ₊₁/aₙ=5/(n+1); tends to 0, so absolute convergence.",
+      "answer": "0"
+    },
+    "transfer": {
+      "question": "Compute root-test limit for aₙ=(n/(2n+1))ⁿ.",
+      "hint": "Nth root is n/(2n+1); limit 1/2, absolute convergence.",
+      "answer": "1/2"
+    },
+    "misconception": "When ratio or root limit equals 1, the test is inconclusive.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 7 (3).pdf",
+        "start": 34,
+        "end": 54
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 56,
+    "day": 10,
+    "title": "Series test selection and mixed practice",
+    "lab": "series",
+    "explain": "First check term limit, then recognize geometric or p-series; use comparison for rational positive terms, ratio for factorials, root for nth powers, alternating test for alternating signs. L=1 requires another test.",
+    "worked": "Σn!/2ⁿ has ratio (n+1)/2→∞, diverges; Σ1/n² has ratio 1 but converges by p-test.",
+    "question": "Does Σ(3/2)ⁿ converge or diverge?",
+    "answer": "diverge",
+    "hint": "Terms fail to approach zero.",
+    "source": "Series pp. 34–54 (root test pp. 41–43)",
+    "practice": [
+      {
+        "question": "For Σ1/n², ratio test gives 1. Does the series converge or diverge?",
+        "answer": "converge",
+        "hint": "Ratio inconclusive, p-series with p=2 converges."
+      },
+      {
+        "question": "For Σ(−1)^n/√n, enter absolutely or conditionally.",
+        "answer": "conditionally",
+        "hint": "Alternating magnitudes decrease to 0; absolute p=1/2 diverges."
+      },
+      {
+        "question": "Does Σ 1/n² converge despite ratio limit 1? yes/no.",
+        "hint": "Ratio is inconclusive; p-series p=2 converges.",
+        "answer": "yes"
+      }
+    ],
+    "guided": {
+      "question": "Does Σ n!/3ⁿ converge? yes/no.",
+      "steps": "Ratio (n+1)/3 grows without bound, greater than 1 in limit; diverges.",
+      "answer": "no"
+    },
+    "transfer": {
+      "question": "Does Σ 1/n² converge despite ratio limit 1? yes/no.",
+      "hint": "Ratio is inconclusive; p-series p=2 converges.",
+      "answer": "yes"
+    },
+    "misconception": "Choose a different test after an inconclusive result.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 7 (3).pdf",
+        "start": 36,
+        "end": 54
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 57,
+    "day": 10,
+    "title": "Mixed review: limits and differentiation",
+    "lab": "derivative",
+    "explain": "Recall domain first, then use limit laws, algebra or justified L’Hôpital; for derivatives choose sum/product/quotient/chain or implicit rule. Check signs and theorem hypotheses.",
+    "worked": "d[x² sin x]/dx=2x sin x+x²cos x.",
+    "question": "Derivative of x² eˣ at 0",
+    "answer": "0",
+    "hint": "2xeˣ+x²eˣ vanishes at 0.",
+    "source": "Limits pp. 64–88 past exams; Differentiation and Applications review",
+    "practice": [
+      {
+        "question": "Find derivative at x=1 of x² ln x.",
+        "answer": "1",
+        "hint": "2x ln x+x; at 1 equals 1."
+      },
+      {
+        "question": "Evaluate lim x→0 (e^(2x)−1)/x.",
+        "answer": "2",
+        "hint": "L’Hôpital: 2e^(2x)/1→2."
+      },
+      {
+        "question": "Find lim x→0 (e^(3x)−1)/x.",
+        "hint": "0/0; L’Hôpital gives 3e^(3x)→3.",
+        "answer": "3"
+      }
+    ],
+    "guided": {
+      "question": "Find derivative of ln(x²+1)·x at x=0.",
+      "steps": "Product rule: ln(x²+1)+x·2x/(x²+1). At 0 both terms vanish.",
+      "answer": "0"
+    },
+    "transfer": {
+      "question": "Find lim x→0 (e^(3x)−1)/x.",
+      "hint": "0/0; L’Hôpital gives 3e^(3x)→3.",
+      "answer": "3"
+    },
+    "misconception": "Check which rule applies rather than blindly differentiating everything.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 2 (1).pdf",
+        "start": 64,
+        "end": 88
+      },
+      {
+        "file": "APPLICATION OF DIFFERENTIATION.pdf",
+        "start": 103,
+        "end": 156
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 58,
+    "day": 10,
+    "title": "Mixed review: integration and applications",
+    "lab": "integral",
+    "explain": "Classify integral by form, check endpoints, choose direct/substitution/parts/trig/partial fractions, then verify by differentiating or computing bounds. For area split where needed.",
+    "worked": "∫₀¹ x eˣ dx=[(x−1)eˣ]₀¹=0−(−1)=1.",
+    "question": "∫₀¹ (4x³+2x)dx",
+    "answer": "2",
+    "hint": "[x⁴+x²]₀¹=2.",
+    "source": "Cumulative review; all sources",
+    "practice": [
+      {
+        "question": "Evaluate ∫₀¹ 6x(x²+1) dx.",
+        "answer": "9/2",
+        "hint": "u=x²+1, du=2x dx: 3∫₁² udu=3(4−1)/2."
+      },
+      {
+        "question": "Evaluate ∫₁∞ 2/x² dx.",
+        "answer": "2",
+        "hint": "lim b→∞ [−2/x]₁ᵇ=2."
+      },
+      {
+        "question": "Area between y=2x and y=x² on [0,2].",
+        "hint": "Integral of 2x−x²: [x²−x³/3]₀²=4−8/3.",
+        "answer": "4/3"
+      }
+    ],
+    "guided": {
+      "question": "Evaluate ∫₀² x/(1+x²) dx divided by ln 5.",
+      "steps": "u=1+x², du=2x dx. Integral (1/2)[ln u]₁⁵=(1/2)ln5.",
+      "answer": "1/2"
+    },
+    "transfer": {
+      "question": "Area between y=2x and y=x² on [0,2].",
+      "hint": "Integral of 2x−x²: [x²−x³/3]₀²=4−8/3.",
+      "answer": "4/3"
+    },
+    "misconception": "Check integration bounds and differentiate indefinite answers to verify.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 5 (3).pdf",
+        "start": 17,
+        "end": 20
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 59,
+    "day": 10,
+    "title": "Mock examination: independent problem solving",
+    "lab": "review",
+    "explain": "Use the separate mock exam in the project. Work without notes for 50 minutes, then mark the answers. Record every misconception and each unverified step.",
+    "worked": "Example check: ∫₀¹ x dx=1/2; explain why this equals triangular area.",
+    "question": "Derivative of x⁵ at 1 (warm-up, not mock score)",
+    "answer": "5",
+    "hint": "5x⁴ at 1 is 5.",
+    "source": "Cumulative review; all sources",
+    "practice": [
+      {
+        "question": "After mock: derivative of (x+1)^4 at x=0.",
+        "answer": "4",
+        "hint": "Chain rule 4(x+1)^3·1; evaluate at zero."
+      },
+      {
+        "question": "After mock: ∫₀² 3x² dx.",
+        "answer": "8",
+        "hint": "[x³]₀²=8."
+      },
+      {
+        "question": "Warm-up: ∫₀¹ 3x² dx.",
+        "hint": "Antiderivative x³; upper minus lower gives 1.",
+        "answer": "1"
+      }
+    ],
+    "guided": {
+      "question": "Warm-up: derivative of x⁶ at 1.",
+      "steps": "Power rule 6x⁵, substitute 1.",
+      "answer": "6"
+    },
+    "transfer": {
+      "question": "Warm-up: ∫₀¹ 3x² dx.",
+      "hint": "Antiderivative x³; upper minus lower gives 1.",
+      "answer": "1"
+    },
+    "misconception": "Warm-up scores are not the mock examination score.",
+    "readingLinks": [],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  },
+  {
+    "id": 60,
+    "day": 10,
+    "title": "Correction clinic and mastery retest",
+    "lab": "review",
+    "explain": "Redo missed questions without notes, explain why your first method failed, then solve an unseen variant. Target 85% overall and no weak outcome below 80%; if not met, add study time.",
+    "worked": "If you forgot +C, differentiate your answer and explain why all constants give the same derivative.",
+    "question": "lim x→2 (x²−4)/(x−2)",
+    "answer": "4",
+    "hint": "Factor, cancel, then substitute.",
+    "source": "Cumulative review; all sources",
+    "practice": [
+      {
+        "question": "Retest: limit x→4 of (x²−16)/(x−4).",
+        "answer": "8",
+        "hint": "Factor and cancel away from x=4, then x+4→8."
+      },
+      {
+        "question": "Retest: local minimum of x²−10x+7 has x-coordinate?",
+        "answer": "5",
+        "hint": "Derivative 2x−10=0; f″=2>0."
+      },
+      {
+        "question": "Retest: does Σ (−1)ⁿ/√n converge absolutely? yes/no.",
+        "hint": "Absolute series p=1/2 diverges. Alternating magnitudes decrease to zero so it converges conditionally.",
+        "answer": "no"
+      }
+    ],
+    "guided": {
+      "question": "Retest: evaluate lim x→5 (x²−25)/(x−5).",
+      "steps": "Factor (x−5)(x+5). Cancel away from 5, then take limit 10.",
+      "answer": "10"
+    },
+    "transfer": {
+      "question": "Retest: does Σ (−1)ⁿ/√n converge absolutely? yes/no.",
+      "hint": "Absolute series p=1/2 diverges. Alternating magnitudes decrease to zero so it converges conditionally.",
+      "answer": "no"
+    },
+    "misconception": "A revealed solution is not evidence of independent mastery.",
+    "readingLinks": [
+      {
+        "file": "CHAPTER 2 (1).pdf",
+        "start": 64,
+        "end": 88
+      },
+      {
+        "file": "CHAPTER 7 (3).pdf",
+        "start": 44,
+        "end": 54
+      }
+    ],
+    "recall": "Write a definition or formula from the previous lesson without notes, then check it.",
+    "teachback": "Explain the rule in your own words, including its conditions. Reproduce the guided solution without looking, then solve the transfer question."
+  }
+]
