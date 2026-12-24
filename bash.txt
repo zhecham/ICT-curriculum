@@ -2,5 +2,5 @@
 title Student Websites
 
 REM Open websites for students
-start "" "https://forms.cloud.microsoft/r/SfJDFb7Z8s"
+start "" "https://forms.cloud.microsoft/r/PKkJW5EdZy"
 exit
