@@ -4,4 +4,5 @@ title Student Websites
 REM Open websites for students
 start "" "https://zhecham.github.io/ICT-curriculum/Q2rev/G8_Q2_Revision.html"
 start "" "https://zhecham.github.io/ICT-curriculum/Q2rev/G9_Q2_Revision.html"
+start "" "https://zhecham.github.io/ICT-curriculum/Grade_6_Web_Adventure.html"
 exit
